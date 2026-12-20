@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="882" height="432" viewBox="0 0 882 432" role="img" aria-labelledby="title description">
+<title id="title">Capsule 0.4.1 / Home</title>
+<desc id="description">Windows ConPTY recording, 98 columns and 24 rows. Isolated session. No saved projects.</desc>
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,Consolas,monospace" font-size="15" xml:space="preserve">
+<rect x="27" y="360" width="828" height="18" fill="#1c1c1c"/>
+<rect x="27" y="378" width="828" height="18" fill="#1c1c1c"/>
+<rect x="27" y="396" width="828" height="18" fill="#1c1c1c"/>
+<rect x="36" y="9" width="9" height="9" fill="#fbb25f"/>
+<rect x="45" y="0" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="0" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="9" width="9" height="9" fill="#f0c857"/>
+<text x="162" y="14" fill="#d5fa45" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text>
+<text x="261" y="14" fill="#808080" textLength="54" lengthAdjust="spacingAndGlyphs">v0.4.1</text>
+<rect x="36" y="18" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="18" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="18" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="18" width="9" height="18" fill="#f0c857"/>
+<rect x="90" y="27" width="9" height="9" fill="#e4dd50"/>
+<rect x="99" y="18" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="18" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="27" width="9" height="9" fill="#d9f348"/>
+<text x="162" y="32" fill="#f5f1e8" textLength="468" lengthAdjust="spacingAndGlyphs">From repository to running application. One command.</text>
+<rect x="27" y="45" width="9" height="9" fill="#ffab62"/>
+<rect x="36" y="36" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="36" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="36" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="36" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="36" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="36" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="36" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="36" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="36" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="36" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="45" width="9" height="9" fill="#d5fa45"/>
+<rect x="27" y="54" width="9" height="18" fill="#ffab62"/>
+<rect x="36" y="54" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="54" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="54" width="9" height="18" fill="#000000"/>
+<rect x="63" y="54" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="54" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="54" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="54" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="54" width="9" height="18" fill="#000000"/>
+<rect x="108" y="54" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="54" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="54" width="9" height="18" fill="#d5fa45"/>
+<text x="162" y="68" fill="#ffab62" textLength="9" lengthAdjust="spacingAndGlyphs">▱</text>
+<text x="180" y="68" fill="#a2a2a2" textLength="153" lengthAdjust="spacingAndGlyphs">~\Desktop\Capsule</text>
+<rect x="27" y="72" width="9" height="18" fill="#ffab62"/>
+<rect x="36" y="72" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="72" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="72" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="72" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="72" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="72" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="72" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="72" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="72" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="72" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="72" width="9" height="18" fill="#d5fa45"/>
+<text x="162" y="86" fill="#ffc56b" textLength="180" lengthAdjust="spacingAndGlyphs">▦ Docker unavailable</text>
+<text x="378" y="86" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">✦</text>
+<text x="396" y="86" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">AI off</text>
+<text x="486" y="86" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">0 running</text>
+<rect x="36" y="90" width="9" height="9" fill="#fbb25f"/>
+<rect x="45" y="90" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="90" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="90" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="90" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="90" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="90" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="90" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="90" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="90" width="9" height="9" fill="#d9f348"/>
+<text x="45" y="140" fill="#f5f1e8" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">Get started</text>
+<text x="63" y="176" fill="#ffab62" textLength="90" lengthAdjust="spacingAndGlyphs">/inspect .</text>
+<text x="297" y="176" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Explore the current directory</text>
+<text x="63" y="194" fill="#ffab62" textLength="189" lengthAdjust="spacingAndGlyphs">/run owner/repository</text>
+<text x="297" y="194" fill="#a2a2a2" textLength="207" lengthAdjust="spacingAndGlyphs">Review a GitHub project</text>
+<text x="63" y="212" fill="#ffab62" textLength="117" lengthAdjust="spacingAndGlyphs">/run ./my-app</text>
+<text x="297" y="212" fill="#a2a2a2" textLength="234" lengthAdjust="spacingAndGlyphs">Launch a local application</text>
+<text x="45" y="266" fill="#808080" textLength="36" lengthAdjust="spacingAndGlyphs">Type</text>
+<text x="90" y="266" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="108" y="266" fill="#808080" textLength="396" lengthAdjust="spacingAndGlyphs">to explore commands or ask a question below.</text>
+<text x="45" y="392" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">›</text>
+<rect x="72" y="378" width="1.125" height="18" fill="#d5fa45"/>
+<text x="81" y="392" fill="#808080" textLength="315" lengthAdjust="spacingAndGlyphs">Type a command or mention a project</text>
+<text x="45" y="428" fill="#808080" textLength="333" lengthAdjust="spacingAndGlyphs">/ commands&#160;&#160;&#160;@ projects&#160;&#160;&#160;? shortcuts</text>
+</g>
+</svg>

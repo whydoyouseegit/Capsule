@@ -1,0 +1,4 @@
+{
+  "name": "capsule-diagnostics",
+  "scripts": { "start": "node server.js" }
+}

@@ -1,0 +1,13 @@
+services:
+  web:
+    image: python:3.12-alpine
+    command: python -m http.server 8000
+    ports: ["8000"]
+    depends_on: [database, cache]
+    environment:
+      - DATABASE_URL
+      - REDIS_URL
+  database:
+    image: postgres:17-alpine
+  cache:
+    image: redis:7-alpine

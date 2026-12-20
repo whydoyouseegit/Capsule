@@ -1,0 +1,139 @@
+name: Release archives
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      version: ${{ steps.check.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Require matching workspace, CLI and tag versions
+        id: check
+        shell: python
+        run: |
+          import json, os, subprocess, tomllib
+          from pathlib import Path
+
+          version = tomllib.loads(Path("Cargo.toml").read_text(encoding="utf-8"))["workspace"]["package"]["version"]
+          data = json.loads(subprocess.check_output(["cargo", "metadata", "--locked", "--format-version", "1", "--no-deps"]))
+          packages = {p["name"]: p["version"] for p in data["packages"]}
+          if packages.get("capsule-cli") != version or set(packages.values()) != {version}:
+              raise SystemExit("All workspace crates must share the same version.")
+          if os.environ["GITHUB_REF_TYPE"] == "tag" and os.environ["GITHUB_REF_NAME"] != "v" + version:
+              raise SystemExit(f"Expected tag v{version}.")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              print(f"version={version}", file=output)
+
+  package:
+    needs: version
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            platform: windows
+            arch: x86_64
+          - os: ubuntu-24.04
+            platform: linux
+            arch: x86_64
+          - os: ubuntu-24.04-arm
+            platform: linux
+            arch: aarch64
+          - os: macos-15-intel
+            platform: macos
+            arch: x86_64
+          - os: macos-latest
+            platform: macos
+            arch: aarch64
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: rustup toolchain install stable --profile minimal
+      - run: cargo build --release --locked -p capsule-cli --bins
+      - name: Verify native binaries and archive with README and license
+        shell: python
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+          PLATFORM: ${{ matrix.platform }}
+          ARCH: ${{ matrix.arch }}
+        run: |
+          import os, subprocess, tarfile, zipfile
+          from pathlib import Path
+
+          version, platform, arch = (os.environ[key] for key in ("VERSION", "PLATFORM", "ARCH"))
+          host = subprocess.check_output(["rustc", "-vV"], text=True).split("host: ")[1].splitlines()[0]
+          if not host.startswith(arch + "-"):
+              raise SystemExit(f"Cannot label {host} binaries as {arch}.")
+          ext = ".exe" if platform == "windows" else ""
+          files = [Path("LICENSE"), Path("README.md")]
+          for command in ("cap", "capsule"):
+              binary = Path("target/release") / (command + ext)
+              actual = subprocess.check_output([binary, "--version"], text=True).strip()
+              if actual.split()[-1] != version:
+                  raise SystemExit(f"Expected {command} {version}, got {actual}.")
+              files.append(binary)
+          Path("artifacts").mkdir()
+          name = f"artifacts/capsule-v{version}-{platform}-{arch}"
+          if platform == "windows":
+              with zipfile.ZipFile(name + ".zip", "x", compression=zipfile.ZIP_DEFLATED) as archive:
+                  for path in files:
+                      archive.write(path, path.name)
+          else:
+              with tarfile.open(name + ".tar.gz", "x:gz") as archive:
+                  for path in files:
+                      archive.add(path, arcname=path.name, recursive=False)
+      - uses: actions/upload-artifact@v7
+        with:
+          name: native-${{ matrix.platform }}-${{ matrix.arch }}
+          path: artifacts/*
+          if-no-files-found: error
+          compression-level: 0
+
+  checksums:
+    needs: [version, package]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: native-*
+          path: artifacts
+          merge-multiple: true
+      - name: Check archive contents and generate SHA256SUMS
+        shell: bash
+        working-directory: artifacts
+        env:
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          prefix="capsule-v${VERSION}"
+          zip="$prefix-windows-x86_64.zip"
+          diff -u <(printf '%s\n' LICENSE README.md cap.exe capsule.exe | sort) <(unzip -Z1 "$zip" | sort)
+          for target in linux-aarch64 linux-x86_64 macos-aarch64 macos-x86_64; do
+            diff -u <(printf '%s\n' LICENSE README.md cap capsule | sort) <(tar -tzf "$prefix-$target.tar.gz" | sort)
+          done
+          sha256sum "$prefix"-*.tar.gz "$zip" > SHA256SUMS
+          sha256sum --check SHA256SUMS
+      - uses: actions/upload-artifact@v7
+        with:
+          name: capsule-v${{ needs.version.outputs.version }}
+          path: artifacts/*
+          if-no-files-found: error
+          compression-level: 0

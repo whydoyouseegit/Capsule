@@ -1,0 +1,7 @@
+{
+  "name": "capsule-express",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "5.1.0" }
+}

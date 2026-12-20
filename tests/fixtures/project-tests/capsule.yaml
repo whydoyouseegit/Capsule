@@ -1,0 +1,17 @@
+version: 2
+runtime:
+  language: node
+  version: "22"
+start:
+  port: 3000
+  command: npm start
+services:
+  postgres:
+    version: "17"
+    persistent: false
+environment:
+  DATABASE_URL:
+    from: services.postgres.url
+  SESSION_SECRET:
+    generate: true
+    secret: true

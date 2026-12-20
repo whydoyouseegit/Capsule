@@ -1,0 +1,6 @@
+{
+  "name": "capsule-isolation-case",
+  "private": true,
+  "scripts": { "start": "node server.js", "test": "node --test suite.test.js" },
+  "dependencies": { "pg": "8.13.1" }
+}

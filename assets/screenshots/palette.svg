@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="972" height="540" viewBox="0 0 972 540" role="img" aria-labelledby="title description">
+<title id="title">Capsule 0.4.1 / Palette</title>
+<desc id="description">Windows ConPTY recording, 108 columns and 30 rows. Isolated session. No saved projects.</desc>
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,Consolas,monospace" font-size="15" xml:space="preserve">
+<rect x="144" y="90" width="684" height="18" fill="#181818"/>
+<rect x="144" y="108" width="684" height="18" fill="#181818"/>
+<rect x="144" y="126" width="684" height="18" fill="#181818"/>
+<rect x="144" y="144" width="18" height="18" fill="#181818"/>
+<rect x="162" y="144" width="648" height="18" fill="#292929"/>
+<rect x="810" y="144" width="18" height="18" fill="#181818"/>
+<rect x="144" y="162" width="684" height="18" fill="#181818"/>
+<rect x="144" y="180" width="684" height="18" fill="#181818"/>
+<rect x="144" y="198" width="684" height="18" fill="#181818"/>
+<rect x="144" y="216" width="684" height="18" fill="#181818"/>
+<rect x="144" y="234" width="684" height="18" fill="#181818"/>
+<rect x="144" y="252" width="684" height="18" fill="#181818"/>
+<rect x="144" y="270" width="684" height="18" fill="#181818"/>
+<rect x="144" y="288" width="684" height="18" fill="#181818"/>
+<rect x="144" y="306" width="684" height="18" fill="#181818"/>
+<rect x="144" y="324" width="684" height="18" fill="#181818"/>
+<rect x="144" y="342" width="684" height="18" fill="#181818"/>
+<rect x="144" y="360" width="684" height="18" fill="#181818"/>
+<rect x="144" y="378" width="684" height="18" fill="#181818"/>
+<rect x="144" y="396" width="27" height="18" fill="#181818"/>
+<rect x="171" y="396" width="135" height="18" fill="#292929"/>
+<rect x="306" y="396" width="522" height="18" fill="#181818"/>
+<rect x="144" y="414" width="684" height="18" fill="#181818"/>
+<rect x="27" y="450" width="918" height="18" fill="#1c1c1c"/>
+<rect x="27" y="468" width="918" height="18" fill="#1c1c1c"/>
+<rect x="27" y="486" width="918" height="18" fill="#1c1c1c"/>
+<rect x="36" y="27" width="9" height="9" fill="#fbb25f"/>
+<rect x="45" y="18" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="18" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="27" width="9" height="9" fill="#f0c857"/>
+<text x="162" y="32" fill="#d5fa45" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text>
+<text x="261" y="32" fill="#808080" textLength="54" lengthAdjust="spacingAndGlyphs">v0.4.1</text>
+<rect x="36" y="36" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="36" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="36" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="36" width="9" height="18" fill="#f0c857"/>
+<rect x="90" y="45" width="9" height="9" fill="#e4dd50"/>
+<rect x="99" y="36" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="36" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="45" width="9" height="9" fill="#d9f348"/>
+<text x="162" y="50" fill="#f5f1e8" textLength="468" lengthAdjust="spacingAndGlyphs">From repository to running application. One command.</text>
+<rect x="27" y="63" width="9" height="9" fill="#ffab62"/>
+<rect x="36" y="54" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="54" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="54" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="54" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="54" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="54" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="54" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="54" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="54" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="54" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="63" width="9" height="9" fill="#d5fa45"/>
+<rect x="27" y="72" width="9" height="18" fill="#ffab62"/>
+<rect x="36" y="72" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="72" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="72" width="9" height="18" fill="#000000"/>
+<rect x="63" y="72" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="72" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="72" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="72" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="72" width="9" height="18" fill="#000000"/>
+<rect x="108" y="72" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="72" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="72" width="9" height="18" fill="#d5fa45"/>
+<text x="162" y="86" fill="#ffab62" textLength="9" lengthAdjust="spacingAndGlyphs">▱</text>
+<text x="180" y="86" fill="#a2a2a2" textLength="153" lengthAdjust="spacingAndGlyphs">~\Desktop\Capsule</text>
+<rect x="27" y="90" width="9" height="18" fill="#ffab62"/>
+<rect x="36" y="90" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="90" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="90" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="90" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="90" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="90" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="90" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="90" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="90" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="90" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="90" width="9" height="18" fill="#d5fa45"/>
+<text x="144" y="104" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">╭</text>
+<text x="162" y="104" fill="#d5fa45" font-weight="bold" textLength="135" lengthAdjust="spacingAndGlyphs">Command palette</text>
+<text x="306" y="104" fill="#d5fa45" textLength="522" lengthAdjust="spacingAndGlyphs">─────────────────────────────────────────────────────────╮</text>
+<rect x="36" y="108" width="9" height="9" fill="#fbb25f"/>
+<rect x="45" y="108" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="108" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="108" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="108" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="108" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="108" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="108" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="108" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="108" width="9" height="9" fill="#d9f348"/>
+<text x="144" y="122" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="171" y="122" fill="#d5fa45" font-weight="bold" textLength="27" lengthAdjust="spacingAndGlyphs">⌕ _</text>
+<text x="819" y="122" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="140" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="819" y="140" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="45" y="158" fill="#f5f1e8" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">Get started</text>
+<text x="144" y="158" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="171" y="158" fill="#d5fa45" font-weight="bold" textLength="360" lengthAdjust="spacingAndGlyphs">&gt; Run new application&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;N</text>
+<text x="819" y="158" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="176" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="176" fill="#f5f1e8" textLength="342" lengthAdjust="spacingAndGlyphs">Open applications&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;2</text>
+<text x="819" y="176" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="63" y="194" fill="#ffab62" textLength="72" lengthAdjust="spacingAndGlyphs">/inspect</text>
+<text x="144" y="194" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="194" fill="#808080" textLength="450" lengthAdjust="spacingAndGlyphs">Restart selected application&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;select an app</text>
+<text x="819" y="194" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="63" y="212" fill="#ffab62" textLength="81" lengthAdjust="spacingAndGlyphs">/run owne</text>
+<text x="144" y="212" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="212" fill="#808080" textLength="450" lengthAdjust="spacingAndGlyphs">Open application logs&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;select an app</text>
+<text x="819" y="212" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="63" y="230" fill="#ffab62" textLength="81" lengthAdjust="spacingAndGlyphs">/run ./my</text>
+<text x="144" y="230" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="230" fill="#808080" textLength="450" lengthAdjust="spacingAndGlyphs">Connect to selected service&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;select an app</text>
+<text x="819" y="230" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="248" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="248" fill="#f5f1e8" textLength="342" lengthAdjust="spacingAndGlyphs">Open AI assistant&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;A</text>
+<text x="819" y="248" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="266" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="266" fill="#f5f1e8" textLength="342" lengthAdjust="spacingAndGlyphs">Switch AI provider&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;9</text>
+<text x="819" y="266" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="45" y="284" fill="#808080" textLength="36" lengthAdjust="spacingAndGlyphs">Type</text>
+<text x="90" y="284" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="108" y="284" fill="#808080" textLength="36" lengthAdjust="spacingAndGlyphs">to e</text>
+<text x="144" y="284" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="284" fill="#f5f1e8" textLength="108" lengthAdjust="spacingAndGlyphs">Change theme</text>
+<text x="819" y="284" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="302" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="302" fill="#f5f1e8" textLength="342" lengthAdjust="spacingAndGlyphs">Run system diagnostics&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;D</text>
+<text x="819" y="302" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="320" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="320" fill="#f5f1e8" textLength="342" lengthAdjust="spacingAndGlyphs">Open settings&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;9</text>
+<text x="819" y="320" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="338" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="338" fill="#f5f1e8" textLength="342" lengthAdjust="spacingAndGlyphs">Keyboard shortcuts&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;?</text>
+<text x="819" y="338" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="356" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="356" fill="#f5f1e8" textLength="342" lengthAdjust="spacingAndGlyphs">View resources&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;4</text>
+<text x="819" y="356" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="374" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="189" y="374" fill="#808080" textLength="450" lengthAdjust="spacingAndGlyphs">Edit environment&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;select an app</text>
+<text x="819" y="374" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="392" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="819" y="392" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="410" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="180" y="410" fill="#d5fa45" font-weight="bold" textLength="117" lengthAdjust="spacingAndGlyphs">Enter&#160;&#160;Select</text>
+<text x="333" y="410" fill="#a2a2a2" textLength="99" lengthAdjust="spacingAndGlyphs">Esc&#160;&#160;Cancel</text>
+<text x="819" y="410" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="144" y="428" fill="#d5fa45" textLength="684" lengthAdjust="spacingAndGlyphs">╰──────────────────────────────────────────────────────────────────────────╯</text>
+<text x="45" y="482" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">›</text>
+<rect x="72" y="468" width="1.125" height="18" fill="#d5fa45"/>
+<text x="81" y="482" fill="#808080" textLength="315" lengthAdjust="spacingAndGlyphs">Type a command or mention a project</text>
+<text x="45" y="518" fill="#808080" textLength="333" lengthAdjust="spacingAndGlyphs">/ commands&#160;&#160;&#160;@ projects&#160;&#160;&#160;? shortcuts</text>
+</g>
+</svg>

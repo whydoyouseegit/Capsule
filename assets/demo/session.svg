@@ -1,0 +1,4084 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="468" viewBox="0 0 936 468" role="img" aria-labelledby="title description">
+<title id="title">Capsule 0.4.1 / Session</title>
+<desc id="description">Windows ConPTY recording, 104 columns and 26 rows. Real local inspection of examples/fastapi-postgres and dashboard. Frame durations follow the capture clock.</desc>
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,Consolas,monospace" font-size="15" xml:space="preserve">
+<defs>
+<g id="c0"><rect x="27" y="378" width="882" height="18" fill="#1c1c1c"/></g>
+<g id="c1"><rect x="27" y="396" width="882" height="18" fill="#1c1c1c"/></g>
+<g id="c2"><rect x="27" y="414" width="882" height="18" fill="#1c1c1c"/></g>
+<g id="c3"><rect x="36" y="27" width="9" height="9" fill="#fbb25f"/></g>
+<g id="c4"><rect x="45" y="18" width="9" height="18" fill="#f7b95d"/></g>
+<g id="c5"><rect x="54" y="18" width="9" height="18" fill="#f4c15a"/></g>
+<g id="c6"><rect x="63" y="27" width="9" height="9" fill="#f0c857"/></g>
+<g id="c7"><text x="162" y="32" fill="#d5fa45" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text></g>
+<g id="c8"><text x="261" y="32" fill="#808080" textLength="54" lengthAdjust="spacingAndGlyphs">v0.4.1</text></g>
+<g id="c9"><rect x="36" y="36" width="9" height="18" fill="#fbb25f"/></g>
+<g id="c10"><rect x="45" y="36" width="9" height="18" fill="#f7b95d"/></g>
+<g id="c11"><rect x="54" y="36" width="9" height="18" fill="#f4c15a"/></g>
+<g id="c12"><rect x="63" y="36" width="9" height="18" fill="#f0c857"/></g>
+<g id="c13"><rect x="90" y="45" width="9" height="9" fill="#e4dd50"/></g>
+<g id="c14"><rect x="99" y="36" width="9" height="18" fill="#e0e44d"/></g>
+<g id="c15"><rect x="108" y="36" width="9" height="18" fill="#ddec4a"/></g>
+<g id="c16"><rect x="117" y="45" width="9" height="9" fill="#d9f348"/></g>
+<g id="c17"><text x="162" y="50" fill="#f5f1e8" textLength="468" lengthAdjust="spacingAndGlyphs">From repository to running application. One command.</text></g>
+<g id="c18"><rect x="27" y="63" width="9" height="9" fill="#ffab62"/></g>
+<g id="c19"><rect x="36" y="54" width="9" height="18" fill="#fbb25f"/></g>
+<g id="c20"><rect x="45" y="54" width="9" height="18" fill="#f7b95d"/></g>
+<g id="c21"><rect x="54" y="54" width="9" height="18" fill="#f4c15a"/></g>
+<g id="c22"><rect x="63" y="54" width="9" height="18" fill="#f0c857"/></g>
+<g id="c23"><rect x="72" y="54" width="9" height="18" fill="#eccf55"/></g>
+<g id="c24"><rect x="81" y="54" width="9" height="18" fill="#e8d652"/></g>
+<g id="c25"><rect x="90" y="54" width="9" height="18" fill="#e4dd50"/></g>
+<g id="c26"><rect x="99" y="54" width="9" height="18" fill="#e0e44d"/></g>
+<g id="c27"><rect x="108" y="54" width="9" height="18" fill="#ddec4a"/></g>
+<g id="c28"><rect x="117" y="54" width="9" height="18" fill="#d9f348"/></g>
+<g id="c29"><rect x="126" y="63" width="9" height="9" fill="#d5fa45"/></g>
+<g id="c30"><rect x="27" y="72" width="9" height="18" fill="#ffab62"/></g>
+<g id="c31"><rect x="36" y="72" width="9" height="18" fill="#fbb25f"/></g>
+<g id="c32"><rect x="45" y="72" width="9" height="18" fill="#f7b95d"/></g>
+<g id="c33"><rect x="54" y="72" width="9" height="18" fill="#000000"/></g>
+<g id="c34"><rect x="63" y="72" width="9" height="18" fill="#f0c857"/></g>
+<g id="c35"><rect x="72" y="72" width="9" height="18" fill="#eccf55"/></g>
+<g id="c36"><rect x="81" y="72" width="9" height="18" fill="#e8d652"/></g>
+<g id="c37"><rect x="90" y="72" width="9" height="18" fill="#e4dd50"/></g>
+<g id="c38"><rect x="99" y="72" width="9" height="18" fill="#000000"/></g>
+<g id="c39"><rect x="108" y="72" width="9" height="18" fill="#ddec4a"/></g>
+<g id="c40"><rect x="117" y="72" width="9" height="18" fill="#d9f348"/></g>
+<g id="c41"><rect x="126" y="72" width="9" height="18" fill="#d5fa45"/></g>
+<g id="c42"><text x="162" y="86" fill="#ffab62" textLength="9" lengthAdjust="spacingAndGlyphs">▱</text></g>
+<g id="c43"><text x="180" y="86" fill="#a2a2a2" textLength="153" lengthAdjust="spacingAndGlyphs">~\Desktop\Capsule</text></g>
+<g id="c44"><rect x="27" y="90" width="9" height="18" fill="#ffab62"/></g>
+<g id="c45"><rect x="36" y="90" width="9" height="18" fill="#fbb25f"/></g>
+<g id="c46"><rect x="45" y="90" width="9" height="18" fill="#f7b95d"/></g>
+<g id="c47"><rect x="54" y="90" width="9" height="18" fill="#f4c15a"/></g>
+<g id="c48"><rect x="63" y="90" width="9" height="18" fill="#f0c857"/></g>
+<g id="c49"><rect x="72" y="90" width="9" height="18" fill="#eccf55"/></g>
+<g id="c50"><rect x="81" y="90" width="9" height="18" fill="#e8d652"/></g>
+<g id="c51"><rect x="90" y="90" width="9" height="18" fill="#e4dd50"/></g>
+<g id="c52"><rect x="99" y="90" width="9" height="18" fill="#e0e44d"/></g>
+<g id="c53"><rect x="108" y="90" width="9" height="18" fill="#ddec4a"/></g>
+<g id="c54"><rect x="117" y="90" width="9" height="18" fill="#d9f348"/></g>
+<g id="c55"><rect x="126" y="90" width="9" height="18" fill="#d5fa45"/></g>
+<g id="c56"><text x="162" y="104" fill="#ffc56b" textLength="180" lengthAdjust="spacingAndGlyphs">▦ Docker unavailable</text></g>
+<g id="c57"><text x="378" y="104" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">✦</text></g>
+<g id="c58"><text x="396" y="104" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">AI off</text></g>
+<g id="c59"><text x="486" y="104" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">0 running</text></g>
+<g id="c60"><rect x="36" y="108" width="9" height="9" fill="#fbb25f"/></g>
+<g id="c61"><rect x="45" y="108" width="9" height="18" fill="#f7b95d"/></g>
+<g id="c62"><rect x="54" y="108" width="9" height="18" fill="#f4c15a"/></g>
+<g id="c63"><rect x="63" y="108" width="9" height="18" fill="#f0c857"/></g>
+<g id="c64"><rect x="72" y="108" width="9" height="18" fill="#eccf55"/></g>
+<g id="c65"><rect x="81" y="108" width="9" height="18" fill="#e8d652"/></g>
+<g id="c66"><rect x="90" y="108" width="9" height="18" fill="#e4dd50"/></g>
+<g id="c67"><rect x="99" y="108" width="9" height="18" fill="#e0e44d"/></g>
+<g id="c68"><rect x="108" y="108" width="9" height="18" fill="#ddec4a"/></g>
+<g id="c69"><rect x="117" y="108" width="9" height="9" fill="#d9f348"/></g>
+<g id="c70"><text x="45" y="158" fill="#f5f1e8" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">Get started</text></g>
+<g id="c71"><text x="63" y="194" fill="#ffab62" textLength="90" lengthAdjust="spacingAndGlyphs">/inspect .</text></g>
+<g id="c72"><text x="297" y="194" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Explore the current directory</text></g>
+<g id="c73"><text x="63" y="212" fill="#ffab62" textLength="189" lengthAdjust="spacingAndGlyphs">/run owner/repository</text></g>
+<g id="c74"><text x="297" y="212" fill="#a2a2a2" textLength="207" lengthAdjust="spacingAndGlyphs">Review a GitHub project</text></g>
+<g id="c75"><text x="63" y="230" fill="#ffab62" textLength="117" lengthAdjust="spacingAndGlyphs">/run ./my-app</text></g>
+<g id="c76"><text x="297" y="230" fill="#a2a2a2" textLength="234" lengthAdjust="spacingAndGlyphs">Launch a local application</text></g>
+<g id="c77"><text x="45" y="284" fill="#808080" textLength="36" lengthAdjust="spacingAndGlyphs">Type</text></g>
+<g id="c78"><text x="90" y="284" fill="#d5fa45" textLength="9" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g id="c79"><text x="108" y="284" fill="#808080" textLength="396" lengthAdjust="spacingAndGlyphs">to explore commands or ask a question below.</text></g>
+<g id="c80"><text x="45" y="410" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">›</text></g>
+<g id="c81"><rect x="72" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c82"><text x="81" y="410" fill="#808080" textLength="315" lengthAdjust="spacingAndGlyphs">Type a command or mention a project</text></g>
+<g id="c83"><text x="45" y="446" fill="#808080" textLength="333" lengthAdjust="spacingAndGlyphs">/ commands&#160;&#160;&#160;@ projects&#160;&#160;&#160;? shortcuts</text></g>
+<g id="c84"><rect x="27" y="198" width="882" height="18" fill="#181818"/></g>
+<g id="c85"><rect x="27" y="216" width="882" height="18" fill="#292929"/></g>
+<g id="c86"><rect x="27" y="234" width="882" height="18" fill="#181818"/></g>
+<g id="c87"><rect x="27" y="252" width="882" height="18" fill="#181818"/></g>
+<g id="c88"><rect x="27" y="270" width="882" height="18" fill="#181818"/></g>
+<g id="c89"><rect x="27" y="288" width="882" height="18" fill="#181818"/></g>
+<g id="c90"><rect x="27" y="306" width="882" height="18" fill="#181818"/></g>
+<g id="c91"><rect x="27" y="324" width="882" height="18" fill="#181818"/></g>
+<g id="c92"><rect x="27" y="342" width="882" height="18" fill="#181818"/></g>
+<g id="c93"><rect x="27" y="360" width="882" height="18" fill="#181818"/></g>
+<g id="c94"><text x="45" y="212" fill="#ffab62" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">Commands</text></g>
+<g id="c95"><text x="810" y="212" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">1–8 of 34</text></g>
+<g id="c96"><text x="36" y="230" fill="#d5fa45" textLength="27" lengthAdjust="spacingAndGlyphs">› ▸</text></g>
+<g id="c97"><text x="81" y="230" fill="#d5fa45" font-weight="bold" textLength="36" lengthAdjust="spacingAndGlyphs">/run</text></g>
+<g id="c98"><text x="207" y="230" fill="#f5f1e8" textLength="243" lengthAdjust="spacingAndGlyphs">Review and launch a project</text></g>
+<g id="c99"><text x="54" y="248" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">⌕</text></g>
+<g id="c100"><text x="81" y="248" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/inspect</text></g>
+<g id="c101"><text x="207" y="248" fill="#a2a2a2" textLength="324" lengthAdjust="spacingAndGlyphs">Inspect a stack and its requirements</text></g>
+<g id="c102"><text x="54" y="266" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▤</text></g>
+<g id="c103"><text x="81" y="266" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/analyze</text></g>
+<g id="c104"><text x="207" y="266" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Analyze the project structure</text></g>
+<g id="c105"><text x="54" y="284" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▱</text></g>
+<g id="c106"><text x="81" y="284" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/projects</text></g>
+<g id="c107"><text x="207" y="284" fill="#a2a2a2" textLength="225" lengthAdjust="spacingAndGlyphs">Browse saved applications</text></g>
+<g id="c108"><text x="54" y="302" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▥</text></g>
+<g id="c109"><text x="81" y="302" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/services</text></g>
+<g id="c110"><text x="207" y="302" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Manage databases and caches</text></g>
+<g id="c111"><text x="54" y="320" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▦</text></g>
+<g id="c112"><text x="81" y="320" fill="#f5f1e8" font-weight="bold" textLength="90" lengthAdjust="spacingAndGlyphs">/dashboard</text></g>
+<g id="c113"><text x="207" y="320" fill="#a2a2a2" textLength="252" lengthAdjust="spacingAndGlyphs">Open the workspace dashboard</text></g>
+<g id="c114"><text x="54" y="338" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▣</text></g>
+<g id="c115"><text x="81" y="338" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/monitor</text></g>
+<g id="c116"><text x="207" y="338" fill="#a2a2a2" textLength="216" lengthAdjust="spacingAndGlyphs">Explore resource history</text></g>
+<g id="c117"><text x="54" y="356" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">≣</text></g>
+<g id="c118"><text x="81" y="356" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">/logs</text></g>
+<g id="c119"><text x="207" y="356" fill="#a2a2a2" textLength="288" lengthAdjust="spacingAndGlyphs">Search and follow container logs</text></g>
+<g id="c120"><text x="792" y="356" fill="#ffc56b" textLength="90" lengthAdjust="spacingAndGlyphs">No project</text></g>
+<g id="c121"><text x="45" y="374" fill="#a2a2a2" textLength="540" lengthAdjust="spacingAndGlyphs">/run&#160;&#160;&lt;source&gt; [--path DIR]&#160;&#160;&#160;&#160;&#160;Example&#160;&#160;&#160;/run owner/project</text></g>
+<g id="c122"><text x="72" y="410" fill="#f5f1e8" textLength="9" lengthAdjust="spacingAndGlyphs">/</text></g>
+<g id="c123"><rect x="81" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c124"><text x="45" y="446" fill="#808080" textLength="306" lengthAdjust="spacingAndGlyphs">↑↓ Move&#160;&#160;&#160;Tab Complete&#160;&#160;&#160;Esc Close</text></g>
+<g id="c125"><text x="810" y="212" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">1–8 of 30</text></g>
+<g id="c126"><text x="36" y="230" fill="#d5fa45" textLength="27" lengthAdjust="spacingAndGlyphs">› ⌕</text></g>
+<g id="c127"><text x="81" y="230" fill="#d5fa45" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/inspect</text></g>
+<g id="c128"><text x="207" y="230" fill="#f5f1e8" textLength="324" lengthAdjust="spacingAndGlyphs">Inspect a stack and its requirements</text></g>
+<g id="c129"><text x="81" y="248" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/diagnose</text></g>
+<g id="c130"><text x="207" y="248" fill="#a2a2a2" textLength="306" lengthAdjust="spacingAndGlyphs">Investigate an application failure</text></g>
+<g id="c131"><text x="54" y="266" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">✧</text></g>
+<g id="c132"><text x="81" y="266" fill="#f5f1e8" font-weight="bold" textLength="36" lengthAdjust="spacingAndGlyphs">/fix</text></g>
+<g id="c133"><text x="207" y="266" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Request a reviewable repair</text></g>
+<g id="c134"><text x="801" y="266" fill="#ffc56b" textLength="81" lengthAdjust="spacingAndGlyphs">/ai setup</text></g>
+<g id="c135"><text x="54" y="284" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">✦</text></g>
+<g id="c136"><text x="81" y="284" fill="#f5f1e8" font-weight="bold" textLength="27" lengthAdjust="spacingAndGlyphs">/ai</text></g>
+<g id="c137"><text x="207" y="284" fill="#a2a2a2" textLength="288" lengthAdjust="spacingAndGlyphs">Review or configure Intelligence</text></g>
+<g id="c138"><text x="54" y="302" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">↶</text></g>
+<g id="c139"><text x="81" y="302" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/history</text></g>
+<g id="c140"><text x="207" y="302" fill="#a2a2a2" textLength="270" lengthAdjust="spacingAndGlyphs">Review this session&#x27;s commands</text></g>
+<g id="c141"><text x="54" y="320" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">↪</text></g>
+<g id="c142"><text x="81" y="320" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">/exit</text></g>
+<g id="c143"><text x="207" y="320" fill="#a2a2a2" textLength="297" lengthAdjust="spacingAndGlyphs">Leave running applications intact</text></g>
+<g id="c144"><text x="54" y="356" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▥</text></g>
+<g id="c145"><text x="81" y="356" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/services</text></g>
+<g id="c146"><text x="207" y="356" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Manage databases and caches</text></g>
+<g id="c147"><text x="45" y="374" fill="#a2a2a2" textLength="504" lengthAdjust="spacingAndGlyphs">/inspect&#160;&#160;&lt;source&gt; [--path DIR]&#160;&#160;&#160;&#160;&#160;Example&#160;&#160;&#160;/inspect .</text></g>
+<g id="c148"><text x="72" y="410" fill="#f5f1e8" textLength="18" lengthAdjust="spacingAndGlyphs">/i</text></g>
+<g id="c149"><rect x="90" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c150"><text x="810" y="212" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">1–8 of 23</text></g>
+<g id="c151"><text x="54" y="248" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">≡</text></g>
+<g id="c152"><text x="81" y="248" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/settings</text></g>
+<g id="c153"><text x="207" y="248" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Edit preferences and defaults</text></g>
+<g id="c154"><text x="54" y="266" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">⌕</text></g>
+<g id="c155"><text x="81" y="266" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/diagnose</text></g>
+<g id="c156"><text x="207" y="266" fill="#a2a2a2" textLength="306" lengthAdjust="spacingAndGlyphs">Investigate an application failure</text></g>
+<g id="c157"><text x="54" y="284" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">±</text></g>
+<g id="c158"><text x="81" y="284" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/patches</text></g>
+<g id="c159"><text x="207" y="284" fill="#a2a2a2" textLength="315" lengthAdjust="spacingAndGlyphs">Inspect and verify proposed changes</text></g>
+<g id="c160"><text x="54" y="302" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▤</text></g>
+<g id="c161"><text x="81" y="302" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/context</text></g>
+<g id="c162"><text x="207" y="302" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Inspect the current context</text></g>
+<g id="c163"><text x="54" y="320" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">⊙</text></g>
+<g id="c164"><text x="81" y="320" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/provider</text></g>
+<g id="c165"><text x="207" y="320" fill="#a2a2a2" textLength="252" lengthAdjust="spacingAndGlyphs">Select an inference provider</text></g>
+<g id="c166"><text x="54" y="338" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">↪</text></g>
+<g id="c167"><text x="81" y="338" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">/exit</text></g>
+<g id="c168"><text x="207" y="338" fill="#a2a2a2" textLength="297" lengthAdjust="spacingAndGlyphs">Leave running applications intact</text></g>
+<g id="c169"><text x="54" y="356" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">›</text></g>
+<g id="c170"><text x="81" y="356" fill="#f5f1e8" font-weight="bold" textLength="54" lengthAdjust="spacingAndGlyphs">/shell</text></g>
+<g id="c171"><text x="207" y="356" fill="#a2a2a2" textLength="198" lengthAdjust="spacingAndGlyphs">Open a container shell</text></g>
+<g id="c172"><text x="756" y="356" fill="#ffc56b" textLength="126" lengthAdjust="spacingAndGlyphs">Docker offline</text></g>
+<g id="c173"><text x="72" y="410" fill="#f5f1e8" textLength="27" lengthAdjust="spacingAndGlyphs">/in</text></g>
+<g id="c174"><rect x="99" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c175"><text x="810" y="212" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">1–8 of 17</text></g>
+<g id="c176"><text x="54" y="266" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">≡</text></g>
+<g id="c177"><text x="81" y="266" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/settings</text></g>
+<g id="c178"><text x="207" y="266" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Edit preferences and defaults</text></g>
+<g id="c179"><text x="54" y="320" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">›</text></g>
+<g id="c180"><text x="81" y="320" fill="#f5f1e8" font-weight="bold" textLength="54" lengthAdjust="spacingAndGlyphs">/shell</text></g>
+<g id="c181"><text x="207" y="320" fill="#a2a2a2" textLength="198" lengthAdjust="spacingAndGlyphs">Open a container shell</text></g>
+<g id="c182"><text x="756" y="320" fill="#ffc56b" textLength="126" lengthAdjust="spacingAndGlyphs">Docker offline</text></g>
+<g id="c183"><text x="54" y="338" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">↶</text></g>
+<g id="c184"><text x="81" y="338" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/history</text></g>
+<g id="c185"><text x="207" y="338" fill="#a2a2a2" textLength="270" lengthAdjust="spacingAndGlyphs">Review this session&#x27;s commands</text></g>
+<g id="c186"><text x="54" y="356" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">⌫</text></g>
+<g id="c187"><text x="81" y="356" fill="#f5f1e8" font-weight="bold" textLength="54" lengthAdjust="spacingAndGlyphs">/clear</text></g>
+<g id="c188"><text x="207" y="356" fill="#a2a2a2" textLength="225" lengthAdjust="spacingAndGlyphs">Clear the session display</text></g>
+<g id="c189"><text x="72" y="410" fill="#f5f1e8" textLength="36" lengthAdjust="spacingAndGlyphs">/ins</text></g>
+<g id="c190"><rect x="108" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c191"><text x="72" y="410" fill="#f5f1e8" textLength="72" lengthAdjust="spacingAndGlyphs">/inspect</text></g>
+<g id="c192"><rect x="153" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c193"><text x="72" y="410" fill="#f5f1e8" textLength="90" lengthAdjust="spacingAndGlyphs">/inspect .</text></g>
+<g id="c194"><rect x="162" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c195"><text x="72" y="410" fill="#f5f1e8" textLength="99" lengthAdjust="spacingAndGlyphs">/inspect ./</text></g>
+<g id="c196"><rect x="171" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c197"><text x="72" y="410" fill="#f5f1e8" textLength="108" lengthAdjust="spacingAndGlyphs">/inspect ./e</text></g>
+<g id="c198"><rect x="180" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c199"><text x="72" y="410" fill="#f5f1e8" textLength="117" lengthAdjust="spacingAndGlyphs">/inspect ./ex</text></g>
+<g id="c200"><rect x="189" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c201"><text x="72" y="410" fill="#f5f1e8" textLength="126" lengthAdjust="spacingAndGlyphs">/inspect ./exa</text></g>
+<g id="c202"><rect x="198" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c203"><text x="72" y="410" fill="#f5f1e8" textLength="135" lengthAdjust="spacingAndGlyphs">/inspect ./exam</text></g>
+<g id="c204"><rect x="207" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c205"><text x="72" y="410" fill="#f5f1e8" textLength="144" lengthAdjust="spacingAndGlyphs">/inspect ./examp</text></g>
+<g id="c206"><rect x="216" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c207"><text x="72" y="410" fill="#f5f1e8" textLength="153" lengthAdjust="spacingAndGlyphs">/inspect ./exampl</text></g>
+<g id="c208"><rect x="225" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c209"><text x="72" y="410" fill="#f5f1e8" textLength="162" lengthAdjust="spacingAndGlyphs">/inspect ./example</text></g>
+<g id="c210"><rect x="234" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c211"><text x="72" y="410" fill="#f5f1e8" textLength="171" lengthAdjust="spacingAndGlyphs">/inspect ./examples</text></g>
+<g id="c212"><rect x="243" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c213"><text x="72" y="410" fill="#f5f1e8" textLength="180" lengthAdjust="spacingAndGlyphs">/inspect ./examples/</text></g>
+<g id="c214"><rect x="252" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c215"><text x="72" y="410" fill="#f5f1e8" textLength="189" lengthAdjust="spacingAndGlyphs">/inspect ./examples/f</text></g>
+<g id="c216"><rect x="261" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c217"><text x="72" y="410" fill="#f5f1e8" textLength="198" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fa</text></g>
+<g id="c218"><rect x="270" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c219"><text x="72" y="410" fill="#f5f1e8" textLength="207" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fas</text></g>
+<g id="c220"><rect x="279" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c221"><text x="72" y="410" fill="#f5f1e8" textLength="216" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fast</text></g>
+<g id="c222"><rect x="288" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c223"><text x="72" y="410" fill="#f5f1e8" textLength="225" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fasta</text></g>
+<g id="c224"><rect x="297" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c225"><text x="72" y="410" fill="#f5f1e8" textLength="234" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastap</text></g>
+<g id="c226"><rect x="306" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c227"><text x="72" y="410" fill="#f5f1e8" textLength="243" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi</text></g>
+<g id="c228"><rect x="315" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c229"><text x="72" y="410" fill="#f5f1e8" textLength="252" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-</text></g>
+<g id="c230"><rect x="324" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c231"><text x="72" y="410" fill="#f5f1e8" textLength="261" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-p</text></g>
+<g id="c232"><rect x="333" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c233"><text x="72" y="410" fill="#f5f1e8" textLength="270" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-po</text></g>
+<g id="c234"><rect x="342" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c235"><text x="72" y="410" fill="#f5f1e8" textLength="279" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-pos</text></g>
+<g id="c236"><rect x="351" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c237"><text x="72" y="410" fill="#f5f1e8" textLength="288" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-post</text></g>
+<g id="c238"><rect x="360" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c239"><text x="72" y="410" fill="#f5f1e8" textLength="297" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-postg</text></g>
+<g id="c240"><rect x="369" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c241"><text x="72" y="410" fill="#f5f1e8" textLength="306" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-postgr</text></g>
+<g id="c242"><rect x="378" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c243"><text x="72" y="410" fill="#f5f1e8" textLength="315" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-postgre</text></g>
+<g id="c244"><rect x="387" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c245"><text x="72" y="410" fill="#f5f1e8" textLength="324" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-postgres</text></g>
+<g id="c246"><rect x="396" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c247"><text x="36" y="32" fill="#d5fa45" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text></g>
+<g id="c248"><text x="135" y="32" fill="#808080" textLength="54" lengthAdjust="spacingAndGlyphs">v0.4.1</text></g>
+<g id="c249"><text x="216" y="32" fill="#a2a2a2" textLength="153" lengthAdjust="spacingAndGlyphs">~\Desktop\Capsule</text></g>
+<g id="c250"><text x="648" y="32" fill="#ffc56b" textLength="162" lengthAdjust="spacingAndGlyphs">Docker unavailable</text></g>
+<g id="c251"><text x="846" y="32" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">AI off</text></g>
+<g id="c252"><text x="36" y="68" fill="#f5f1e8" font-weight="bold" textLength="324" lengthAdjust="spacingAndGlyphs">/inspect ./examples/fastapi-postgres</text></g>
+<g id="c253"><text x="36" y="86" fill="#ffab62" textLength="315" lengthAdjust="spacingAndGlyphs">⠙&#160;&#160;Analyze&#160;&#160;&#160;&#160;0.0s&#160;&#160;&#160;&#160;Ctrl+C Cancel</text></g>
+<g id="c254"><text x="54" y="68" fill="#a2a2a2" textLength="477" lengthAdjust="spacingAndGlyphs">Check requirements&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;0 ms&#160;&#160;&#160;completed</text></g>
+<g id="c255"><text x="54" y="86" fill="#a2a2a2" textLength="477" lengthAdjust="spacingAndGlyphs">Resolve repository&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;0 ms&#160;&#160;&#160;completed</text></g>
+<g id="c256"><text x="54" y="104" fill="#a2a2a2" textLength="477" lengthAdjust="spacingAndGlyphs">Create isolated snapshot&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;2 ms&#160;&#160;&#160;completed</text></g>
+<g id="c257"><text x="54" y="122" fill="#a2a2a2" textLength="477" lengthAdjust="spacingAndGlyphs">Scan project&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;0 ms&#160;&#160;&#160;completed</text></g>
+<g id="c258"><text x="54" y="140" fill="#a2a2a2" textLength="477" lengthAdjust="spacingAndGlyphs">Detect technology&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;25 ms&#160;&#160;&#160;completed</text></g>
+<g id="c259"><text x="54" y="158" fill="#a2a2a2" textLength="477" lengthAdjust="spacingAndGlyphs">Analyze environment&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;19 ms&#160;&#160;&#160;completed</text></g>
+<g id="c260"><text x="54" y="176" fill="#a2a2a2" textLength="477" lengthAdjust="spacingAndGlyphs">Validate security policy&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;0 ms&#160;&#160;&#160;completed</text></g>
+<g id="c261"><text x="54" y="194" fill="#a2a2a2" textLength="477" lengthAdjust="spacingAndGlyphs">Generate execution plan&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;0 ms&#160;&#160;&#160;completed</text></g>
+<g id="c262"><text x="54" y="212" fill="#a2a2a2" textLength="450" lengthAdjust="spacingAndGlyphs">fastapi-postgres&#160;&#160;&#160;FastAPI&#160;&#160;&#160;Python 3.12&#160;&#160;&#160;2 files</text></g>
+<g id="c263"><text x="54" y="230" fill="#a2a2a2" textLength="225" lengthAdjust="spacingAndGlyphs">Manager&#160;&#160;&#160;&#160;&#160;&#160;requirements</text></g>
+<g id="c264"><text x="54" y="248" fill="#a2a2a2" textLength="153" lengthAdjust="spacingAndGlyphs">Port&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;8000</text></g>
+<g id="c265"><text x="54" y="266" fill="#a2a2a2" textLength="270" lengthAdjust="spacingAndGlyphs">Service&#160;&#160;&#160;&#160;&#160;&#160;PostgreSQL&#160;&#160;&#160;High</text></g>
+<g id="c266"><text x="54" y="284" fill="#a2a2a2" textLength="531" lengthAdjust="spacingAndGlyphs">Install&#160;&#160;&#160;&#160;&#160;&#160;pip install --no-cache-dir -r requirements.txt</text></g>
+<g id="c267"><text x="54" y="302" fill="#a2a2a2" textLength="594" lengthAdjust="spacingAndGlyphs">Start&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;python -m uvicorn main:app --host 0.0.0.0 --port 8000</text></g>
+<g id="c268"><text x="54" y="320" fill="#a2a2a2" textLength="315" lengthAdjust="spacingAndGlyphs">Environment&#160;&#160;1 detected&#160;&#160;&#160;1 missing</text></g>
+<g id="c269"><text x="54" y="338" fill="#a2a2a2" textLength="225" lengthAdjust="spacingAndGlyphs">Required&#160;&#160;&#160;&#160;&#160;DATABASE_URL</text></g>
+<g id="c270"><text x="36" y="374" fill="#d5fa45" textLength="99" lengthAdjust="spacingAndGlyphs">^O Collapse</text></g>
+<g id="c271"><text x="171" y="374" fill="#a2a2a2" textLength="63" lengthAdjust="spacingAndGlyphs">^Y Copy</text></g>
+<g id="c272"><text x="270" y="374" fill="#a2a2a2" textLength="72" lengthAdjust="spacingAndGlyphs">^T Retry</text></g>
+<g id="c273"><text x="378" y="374" fill="#a2a2a2" textLength="180" lengthAdjust="spacingAndGlyphs">PgUp / PgDn&#160;&#160;&#160;Scroll</text></g>
+<g id="c274"><text x="810" y="212" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">1–8 of 22</text></g>
+<g id="c275"><text x="36" y="230" fill="#d5fa45" textLength="27" lengthAdjust="spacingAndGlyphs">› ▦</text></g>
+<g id="c276"><text x="81" y="230" fill="#d5fa45" font-weight="bold" textLength="90" lengthAdjust="spacingAndGlyphs">/dashboard</text></g>
+<g id="c277"><text x="207" y="230" fill="#f5f1e8" textLength="252" lengthAdjust="spacingAndGlyphs">Open the workspace dashboard</text></g>
+<g id="c278"><text x="54" y="248" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">∿</text></g>
+<g id="c279"><text x="81" y="248" fill="#f5f1e8" font-weight="bold" textLength="63" lengthAdjust="spacingAndGlyphs">/doctor</text></g>
+<g id="c280"><text x="207" y="248" fill="#a2a2a2" textLength="297" lengthAdjust="spacingAndGlyphs">Check Docker and the local system</text></g>
+<g id="c281"><text x="54" y="284" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">◇</text></g>
+<g id="c282"><text x="81" y="284" fill="#f5f1e8" font-weight="bold" textLength="54" lengthAdjust="spacingAndGlyphs">/model</text></g>
+<g id="c283"><text x="207" y="284" fill="#a2a2a2" textLength="288" lengthAdjust="spacingAndGlyphs">Choose a model for this provider</text></g>
+<g id="c284"><text x="801" y="284" fill="#ffc56b" textLength="81" lengthAdjust="spacingAndGlyphs">/ai setup</text></g>
+<g id="c285"><text x="54" y="302" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">⊙</text></g>
+<g id="c286"><text x="81" y="302" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/provider</text></g>
+<g id="c287"><text x="207" y="302" fill="#a2a2a2" textLength="252" lengthAdjust="spacingAndGlyphs">Select an inference provider</text></g>
+<g id="c288"><text x="54" y="320" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">≡</text></g>
+<g id="c289"><text x="81" y="320" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/settings</text></g>
+<g id="c290"><text x="207" y="320" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Edit preferences and defaults</text></g>
+<g id="c291"><text x="54" y="338" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▥</text></g>
+<g id="c292"><text x="81" y="338" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/services</text></g>
+<g id="c293"><text x="207" y="338" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Manage databases and caches</text></g>
+<g id="c294"><text x="54" y="356" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▸</text></g>
+<g id="c295"><text x="81" y="356" fill="#f5f1e8" font-weight="bold" textLength="36" lengthAdjust="spacingAndGlyphs">/run</text></g>
+<g id="c296"><text x="207" y="356" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Review and launch a project</text></g>
+<g id="c297"><text x="45" y="374" fill="#a2a2a2" textLength="90" lengthAdjust="spacingAndGlyphs">/dashboard</text></g>
+<g id="c298"><text x="72" y="410" fill="#f5f1e8" textLength="18" lengthAdjust="spacingAndGlyphs">/d</text></g>
+<g id="c299"><text x="810" y="212" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">1–8 of 13</text></g>
+<g id="c300"><text x="54" y="266" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▥</text></g>
+<g id="c301"><text x="81" y="266" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/services</text></g>
+<g id="c302"><text x="207" y="266" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Manage databases and caches</text></g>
+<g id="c303"><text x="54" y="284" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">×</text></g>
+<g id="c304"><text x="81" y="284" fill="#f5f1e8" font-weight="bold" textLength="63" lengthAdjust="spacingAndGlyphs">/remove</text></g>
+<g id="c305"><text x="207" y="284" fill="#a2a2a2" textLength="252" lengthAdjust="spacingAndGlyphs">Review removal and keep data</text></g>
+<g id="c306"><text x="756" y="284" fill="#ffc56b" textLength="126" lengthAdjust="spacingAndGlyphs">Docker offline</text></g>
+<g id="c307"><text x="54" y="302" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▸</text></g>
+<g id="c308"><text x="81" y="302" fill="#f5f1e8" font-weight="bold" textLength="36" lengthAdjust="spacingAndGlyphs">/run</text></g>
+<g id="c309"><text x="207" y="302" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Review and launch a project</text></g>
+<g id="c310"><text x="54" y="320" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▱</text></g>
+<g id="c311"><text x="81" y="320" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/projects</text></g>
+<g id="c312"><text x="207" y="320" fill="#a2a2a2" textLength="225" lengthAdjust="spacingAndGlyphs">Browse saved applications</text></g>
+<g id="c313"><text x="54" y="338" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">∿</text></g>
+<g id="c314"><text x="81" y="338" fill="#f5f1e8" font-weight="bold" textLength="63" lengthAdjust="spacingAndGlyphs">/doctor</text></g>
+<g id="c315"><text x="207" y="338" fill="#a2a2a2" textLength="297" lengthAdjust="spacingAndGlyphs">Check Docker and the local system</text></g>
+<g id="c316"><text x="54" y="356" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">?</text></g>
+<g id="c317"><text x="81" y="356" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">/help</text></g>
+<g id="c318"><text x="207" y="356" fill="#a2a2a2" textLength="324" lengthAdjust="spacingAndGlyphs">Show commands and keyboard shortcuts</text></g>
+<g id="c319"><text x="72" y="410" fill="#f5f1e8" textLength="27" lengthAdjust="spacingAndGlyphs">/da</text></g>
+<g id="c320"><text x="810" y="212" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">1–8 of 10</text></g>
+<g id="c321"><text x="54" y="302" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">∿</text></g>
+<g id="c322"><text x="81" y="302" fill="#f5f1e8" font-weight="bold" textLength="63" lengthAdjust="spacingAndGlyphs">/doctor</text></g>
+<g id="c323"><text x="207" y="302" fill="#a2a2a2" textLength="297" lengthAdjust="spacingAndGlyphs">Check Docker and the local system</text></g>
+<g id="c324"><text x="54" y="320" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">?</text></g>
+<g id="c325"><text x="81" y="320" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">/help</text></g>
+<g id="c326"><text x="207" y="320" fill="#a2a2a2" textLength="324" lengthAdjust="spacingAndGlyphs">Show commands and keyboard shortcuts</text></g>
+<g id="c327"><text x="54" y="338" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">≡</text></g>
+<g id="c328"><text x="81" y="338" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/settings</text></g>
+<g id="c329"><text x="207" y="338" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Edit preferences and defaults</text></g>
+<g id="c330"><text x="72" y="410" fill="#f5f1e8" textLength="36" lengthAdjust="spacingAndGlyphs">/das</text></g>
+<g id="c331"><rect x="27" y="306" width="882" height="18" fill="#292929"/></g>
+<g id="c332"><text x="45" y="302" fill="#ffab62" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">Commands</text></g>
+<g id="c333"><text x="882" y="302" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">3</text></g>
+<g id="c334"><text x="36" y="320" fill="#d5fa45" textLength="27" lengthAdjust="spacingAndGlyphs">› ▦</text></g>
+<g id="c335"><text x="81" y="320" fill="#d5fa45" font-weight="bold" textLength="90" lengthAdjust="spacingAndGlyphs">/dashboard</text></g>
+<g id="c336"><text x="207" y="320" fill="#f5f1e8" textLength="252" lengthAdjust="spacingAndGlyphs">Open the workspace dashboard</text></g>
+<g id="c337"><text x="72" y="410" fill="#f5f1e8" textLength="45" lengthAdjust="spacingAndGlyphs">/dash</text></g>
+<g id="c338"><rect x="117" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c339"><rect x="27" y="342" width="882" height="18" fill="#292929"/></g>
+<g id="c340"><text x="45" y="338" fill="#ffab62" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">Commands</text></g>
+<g id="c341"><text x="882" y="338" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">1</text></g>
+<g id="c342"><text x="36" y="356" fill="#d5fa45" textLength="27" lengthAdjust="spacingAndGlyphs">› ▦</text></g>
+<g id="c343"><text x="81" y="356" fill="#d5fa45" font-weight="bold" textLength="90" lengthAdjust="spacingAndGlyphs">/dashboard</text></g>
+<g id="c344"><text x="207" y="356" fill="#f5f1e8" textLength="252" lengthAdjust="spacingAndGlyphs">Open the workspace dashboard</text></g>
+<g id="c345"><text x="72" y="410" fill="#f5f1e8" textLength="54" lengthAdjust="spacingAndGlyphs">/dashb</text></g>
+<g id="c346"><rect x="126" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c347"><text x="72" y="410" fill="#f5f1e8" textLength="63" lengthAdjust="spacingAndGlyphs">/dashbo</text></g>
+<g id="c348"><rect x="135" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c349"><text x="72" y="410" fill="#f5f1e8" textLength="72" lengthAdjust="spacingAndGlyphs">/dashboa</text></g>
+<g id="c350"><rect x="144" y="396" width="1.125" height="18" fill="#d5fa45"/></g>
+<g id="c351"><text x="72" y="410" fill="#f5f1e8" textLength="81" lengthAdjust="spacingAndGlyphs">/dashboar</text></g>
+<g id="c352"><text x="72" y="410" fill="#f5f1e8" textLength="90" lengthAdjust="spacingAndGlyphs">/dashboard</text></g>
+<g id="c353"><rect x="810" y="36" width="117" height="18" fill="#292929"/></g>
+<g id="c354"><rect x="9" y="72" width="918" height="18" fill="#181818"/></g>
+<g id="c355"><rect x="9" y="90" width="918" height="18" fill="#181818"/></g>
+<g id="c356"><rect x="9" y="108" width="918" height="18" fill="#181818"/></g>
+<g id="c357"><rect x="0" y="450" width="936" height="18" fill="#181818"/></g>
+<g id="c358"><text x="18" y="14" fill="#d5fa45" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text></g>
+<g id="c359"><text x="108" y="14" fill="#808080" textLength="72" lengthAdjust="spacingAndGlyphs">0.4.1&#160;&#160;/</text></g>
+<g id="c360"><text x="198" y="14" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">Dashboard</text></g>
+<g id="c361"><text x="864" y="14" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">AI off</text></g>
+<g id="c362"><text x="0" y="32" fill="#303030" textLength="936" lengthAdjust="spacingAndGlyphs">────────────────────────────────────────────────────────────────────────────────────────────────────────</text></g>
+<g id="c363"><text x="18" y="50" fill="#ffc56b" textLength="243" lengthAdjust="spacingAndGlyphs">! Docker Engine unavailable</text></g>
+<g id="c364"><text x="819" y="50" fill="#f5f1e8" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">D&#160;&#160;Diagnose</text></g>
+<g id="c365"><text x="27" y="104" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">▣</text></g>
+<g id="c366"><text x="45" y="104" fill="#a2a2a2" textLength="72" lengthAdjust="spacingAndGlyphs">Host CPU</text></g>
+<g id="c367"><text x="135" y="104" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">25.1%</text></g>
+<g id="c368"><text x="207" y="104" fill="#808080" textLength="72" lengthAdjust="spacingAndGlyphs">20 cores</text></g>
+<g id="c369"><text x="360" y="104" fill="#91d875" textLength="90" lengthAdjust="spacingAndGlyphs">▂▂▂▁▂▁▁ ▁▂</text></g>
+<g id="c370"><text x="486" y="104" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">▥</text></g>
+<g id="c371"><text x="504" y="104" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">Memory</text></g>
+<g id="c372"><text x="576" y="104" fill="#f5f1e8" font-weight="bold" textLength="171" lengthAdjust="spacingAndGlyphs">18.0 GiB / 31.8 GiB</text></g>
+<g id="c373"><rect x="810" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c374"><rect x="819" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c375"><rect x="828" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c376"><rect x="837" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c377"><rect x="846" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c378"><rect x="855" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c379"><rect x="864" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c380"><rect x="873" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c381"><rect x="882" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c382"><rect x="891" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c383"><rect x="900" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c384"><text x="18" y="158" fill="#f5f1e8" font-weight="bold" textLength="207" lengthAdjust="spacingAndGlyphs">Your workspace is empty</text></g>
+<g id="c385"><text x="18" y="176" fill="#a2a2a2" textLength="468" lengthAdjust="spacingAndGlyphs">Start with a local directory or a GitHub repository.</text></g>
+<g id="c386"><text x="18" y="446" fill="#808080" textLength="297" lengthAdjust="spacingAndGlyphs">Ctrl+P&#160;&#160;Commands&#160;&#160;&#160;&#160;&#160;Tab&#160;&#160;Screens</text></g>
+<g id="c387"><text x="9" y="464" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">0</text></g>
+<g id="c388"><text x="27" y="464" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Home</text></g>
+<g id="c389"><text x="81" y="464" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">N</text></g>
+<g id="c390"><text x="99" y="464" fill="#a2a2a2" textLength="99" lengthAdjust="spacingAndGlyphs">New project</text></g>
+<g id="c391"><text x="216" y="464" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">?</text></g>
+<g id="c392"><text x="234" y="464" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Help</text></g>
+<g id="c393"><text x="288" y="464" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">Q</text></g>
+<g id="c394"><text x="306" y="464" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Quit</text></g>
+<g id="c395"><text x="135" y="104" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">13.1%</text></g>
+<g id="c396"><text x="351" y="104" fill="#91d875" textLength="99" lengthAdjust="spacingAndGlyphs">▂▂▂▁▂▁▁ ▁▂▁</text></g>
+<g id="c397"><text x="576" y="104" fill="#f5f1e8" font-weight="bold" textLength="171" lengthAdjust="spacingAndGlyphs">17.5 GiB / 31.8 GiB</text></g>
+<g id="c398"><rect x="801" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c399"><text x="135" y="104" fill="#f5f1e8" font-weight="bold" textLength="36" lengthAdjust="spacingAndGlyphs">8.2%</text></g>
+<g id="c400"><text x="198" y="104" fill="#808080" textLength="72" lengthAdjust="spacingAndGlyphs">20 cores</text></g>
+<g id="c401"><text x="342" y="104" fill="#91d875" textLength="99" lengthAdjust="spacingAndGlyphs">▂▂▂▁▂▁▁ ▁▂▁</text></g>
+<g id="c402"><rect x="792" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+<g id="c403"><text x="135" y="104" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">11.5%</text></g>
+<g id="c404"><text x="333" y="104" fill="#91d875" textLength="99" lengthAdjust="spacingAndGlyphs">▂▂▂▁▂▁▁ ▁▂▁</text></g>
+<g id="c405"><text x="576" y="104" fill="#f5f1e8" font-weight="bold" textLength="171" lengthAdjust="spacingAndGlyphs">17.4 GiB / 31.8 GiB</text></g>
+<g id="c406"><rect x="783" y="99" width="9" height="9" fill="#8cc8ff"/></g>
+</defs>
+<g visibility="visible"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="visible;hidden;hidden" keyTimes="0;0.082923;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c81"/>
+<use href="#c82"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.082923;0.169462;1" repeatCount="indefinite"/>
+<use href="#c84"/>
+<use href="#c85"/>
+<use href="#c86"/>
+<use href="#c87"/>
+<use href="#c88"/>
+<use href="#c89"/>
+<use href="#c90"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c94"/>
+<use href="#c95"/>
+<use href="#c96"/>
+<use href="#c97"/>
+<use href="#c98"/>
+<use href="#c99"/>
+<use href="#c100"/>
+<use href="#c101"/>
+<use href="#c102"/>
+<use href="#c103"/>
+<use href="#c104"/>
+<use href="#c105"/>
+<use href="#c106"/>
+<use href="#c107"/>
+<use href="#c108"/>
+<use href="#c109"/>
+<use href="#c110"/>
+<use href="#c111"/>
+<use href="#c112"/>
+<use href="#c113"/>
+<use href="#c114"/>
+<use href="#c115"/>
+<use href="#c116"/>
+<use href="#c117"/>
+<use href="#c118"/>
+<use href="#c119"/>
+<use href="#c120"/>
+<use href="#c121"/>
+<use href="#c80"/>
+<use href="#c122"/>
+<use href="#c123"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.169462;0.177923;1" repeatCount="indefinite"/>
+<use href="#c84"/>
+<use href="#c85"/>
+<use href="#c86"/>
+<use href="#c87"/>
+<use href="#c88"/>
+<use href="#c89"/>
+<use href="#c90"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c94"/>
+<use href="#c125"/>
+<use href="#c126"/>
+<use href="#c127"/>
+<use href="#c128"/>
+<use href="#c99"/>
+<use href="#c129"/>
+<use href="#c130"/>
+<use href="#c131"/>
+<use href="#c132"/>
+<use href="#c133"/>
+<use href="#c134"/>
+<use href="#c135"/>
+<use href="#c136"/>
+<use href="#c137"/>
+<use href="#c138"/>
+<use href="#c139"/>
+<use href="#c140"/>
+<use href="#c141"/>
+<use href="#c142"/>
+<use href="#c143"/>
+<use href="#c114"/>
+<use href="#c115"/>
+<use href="#c116"/>
+<use href="#c144"/>
+<use href="#c145"/>
+<use href="#c146"/>
+<use href="#c147"/>
+<use href="#c80"/>
+<use href="#c148"/>
+<use href="#c149"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.177923;0.185077;1" repeatCount="indefinite"/>
+<use href="#c84"/>
+<use href="#c85"/>
+<use href="#c86"/>
+<use href="#c87"/>
+<use href="#c88"/>
+<use href="#c89"/>
+<use href="#c90"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c94"/>
+<use href="#c150"/>
+<use href="#c126"/>
+<use href="#c127"/>
+<use href="#c128"/>
+<use href="#c151"/>
+<use href="#c152"/>
+<use href="#c153"/>
+<use href="#c154"/>
+<use href="#c155"/>
+<use href="#c156"/>
+<use href="#c157"/>
+<use href="#c158"/>
+<use href="#c159"/>
+<use href="#c160"/>
+<use href="#c161"/>
+<use href="#c162"/>
+<use href="#c163"/>
+<use href="#c164"/>
+<use href="#c165"/>
+<use href="#c166"/>
+<use href="#c167"/>
+<use href="#c168"/>
+<use href="#c169"/>
+<use href="#c170"/>
+<use href="#c171"/>
+<use href="#c172"/>
+<use href="#c147"/>
+<use href="#c80"/>
+<use href="#c173"/>
+<use href="#c174"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.185077;0.193538;1" repeatCount="indefinite"/>
+<use href="#c84"/>
+<use href="#c85"/>
+<use href="#c86"/>
+<use href="#c87"/>
+<use href="#c88"/>
+<use href="#c89"/>
+<use href="#c90"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c94"/>
+<use href="#c175"/>
+<use href="#c126"/>
+<use href="#c127"/>
+<use href="#c128"/>
+<use href="#c99"/>
+<use href="#c129"/>
+<use href="#c130"/>
+<use href="#c176"/>
+<use href="#c177"/>
+<use href="#c178"/>
+<use href="#c157"/>
+<use href="#c158"/>
+<use href="#c159"/>
+<use href="#c160"/>
+<use href="#c161"/>
+<use href="#c162"/>
+<use href="#c179"/>
+<use href="#c180"/>
+<use href="#c181"/>
+<use href="#c182"/>
+<use href="#c183"/>
+<use href="#c184"/>
+<use href="#c185"/>
+<use href="#c186"/>
+<use href="#c187"/>
+<use href="#c188"/>
+<use href="#c147"/>
+<use href="#c80"/>
+<use href="#c189"/>
+<use href="#c190"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.193538;0.226000;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c191"/>
+<use href="#c192"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.226000;0.234385;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c193"/>
+<use href="#c194"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.234385;0.241615;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c195"/>
+<use href="#c196"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.241615;0.250000;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c197"/>
+<use href="#c198"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.250000;0.259615;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c199"/>
+<use href="#c200"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.259615;0.268077;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c201"/>
+<use href="#c202"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.268077;0.275231;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c203"/>
+<use href="#c204"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.275231;0.283692;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c205"/>
+<use href="#c206"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.283692;0.290846;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c207"/>
+<use href="#c208"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.290846;0.299308;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c209"/>
+<use href="#c210"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.299308;0.306538;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c211"/>
+<use href="#c212"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.306538;0.314923;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c213"/>
+<use href="#c214"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.314923;0.322154;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c215"/>
+<use href="#c216"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.322154;0.330538;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c217"/>
+<use href="#c218"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.330538;0.338923;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c219"/>
+<use href="#c220"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.338923;0.346154;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c221"/>
+<use href="#c222"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.346154;0.354615;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c223"/>
+<use href="#c224"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.354615;0.361769;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c225"/>
+<use href="#c226"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.361769;0.370231;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c227"/>
+<use href="#c228"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.370231;0.377385;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c229"/>
+<use href="#c230"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.377385;0.385846;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c231"/>
+<use href="#c232"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.385846;0.393077;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c233"/>
+<use href="#c234"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.393077;0.401462;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c235"/>
+<use href="#c236"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.401462;0.408692;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c237"/>
+<use href="#c238"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.408692;0.417077;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c239"/>
+<use href="#c240"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.417077;0.425462;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c241"/>
+<use href="#c242"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.425462;0.432692;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c243"/>
+<use href="#c244"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.432692;0.479615;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c3"/>
+<use href="#c4"/>
+<use href="#c5"/>
+<use href="#c6"/>
+<use href="#c7"/>
+<use href="#c8"/>
+<use href="#c9"/>
+<use href="#c10"/>
+<use href="#c11"/>
+<use href="#c12"/>
+<use href="#c13"/>
+<use href="#c14"/>
+<use href="#c15"/>
+<use href="#c16"/>
+<use href="#c17"/>
+<use href="#c18"/>
+<use href="#c19"/>
+<use href="#c20"/>
+<use href="#c21"/>
+<use href="#c22"/>
+<use href="#c23"/>
+<use href="#c24"/>
+<use href="#c25"/>
+<use href="#c26"/>
+<use href="#c27"/>
+<use href="#c28"/>
+<use href="#c29"/>
+<use href="#c30"/>
+<use href="#c31"/>
+<use href="#c32"/>
+<use href="#c33"/>
+<use href="#c34"/>
+<use href="#c35"/>
+<use href="#c36"/>
+<use href="#c37"/>
+<use href="#c38"/>
+<use href="#c39"/>
+<use href="#c40"/>
+<use href="#c41"/>
+<use href="#c42"/>
+<use href="#c43"/>
+<use href="#c44"/>
+<use href="#c45"/>
+<use href="#c46"/>
+<use href="#c47"/>
+<use href="#c48"/>
+<use href="#c49"/>
+<use href="#c50"/>
+<use href="#c51"/>
+<use href="#c52"/>
+<use href="#c53"/>
+<use href="#c54"/>
+<use href="#c55"/>
+<use href="#c56"/>
+<use href="#c57"/>
+<use href="#c58"/>
+<use href="#c59"/>
+<use href="#c60"/>
+<use href="#c61"/>
+<use href="#c62"/>
+<use href="#c63"/>
+<use href="#c64"/>
+<use href="#c65"/>
+<use href="#c66"/>
+<use href="#c67"/>
+<use href="#c68"/>
+<use href="#c69"/>
+<use href="#c70"/>
+<use href="#c71"/>
+<use href="#c72"/>
+<use href="#c73"/>
+<use href="#c74"/>
+<use href="#c75"/>
+<use href="#c76"/>
+<use href="#c77"/>
+<use href="#c78"/>
+<use href="#c79"/>
+<use href="#c80"/>
+<use href="#c245"/>
+<use href="#c246"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.479615;0.484385;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c252"/>
+<use href="#c253"/>
+<use href="#c80"/>
+<use href="#c81"/>
+<use href="#c82"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.484385;0.695923;1" repeatCount="indefinite"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c262"/>
+<use href="#c263"/>
+<use href="#c264"/>
+<use href="#c265"/>
+<use href="#c266"/>
+<use href="#c267"/>
+<use href="#c268"/>
+<use href="#c269"/>
+<use href="#c270"/>
+<use href="#c271"/>
+<use href="#c272"/>
+<use href="#c273"/>
+<use href="#c80"/>
+<use href="#c81"/>
+<use href="#c82"/>
+<use href="#c83"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.695923;0.704308;1" repeatCount="indefinite"/>
+<use href="#c84"/>
+<use href="#c85"/>
+<use href="#c86"/>
+<use href="#c87"/>
+<use href="#c88"/>
+<use href="#c89"/>
+<use href="#c90"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c94"/>
+<use href="#c95"/>
+<use href="#c96"/>
+<use href="#c97"/>
+<use href="#c98"/>
+<use href="#c99"/>
+<use href="#c100"/>
+<use href="#c101"/>
+<use href="#c102"/>
+<use href="#c103"/>
+<use href="#c104"/>
+<use href="#c105"/>
+<use href="#c106"/>
+<use href="#c107"/>
+<use href="#c108"/>
+<use href="#c109"/>
+<use href="#c110"/>
+<use href="#c111"/>
+<use href="#c112"/>
+<use href="#c113"/>
+<use href="#c114"/>
+<use href="#c115"/>
+<use href="#c116"/>
+<use href="#c117"/>
+<use href="#c118"/>
+<use href="#c119"/>
+<use href="#c120"/>
+<use href="#c121"/>
+<use href="#c80"/>
+<use href="#c122"/>
+<use href="#c123"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.704308;0.711538;1" repeatCount="indefinite"/>
+<use href="#c84"/>
+<use href="#c85"/>
+<use href="#c86"/>
+<use href="#c87"/>
+<use href="#c88"/>
+<use href="#c89"/>
+<use href="#c90"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c94"/>
+<use href="#c274"/>
+<use href="#c275"/>
+<use href="#c276"/>
+<use href="#c277"/>
+<use href="#c278"/>
+<use href="#c279"/>
+<use href="#c280"/>
+<use href="#c154"/>
+<use href="#c155"/>
+<use href="#c156"/>
+<use href="#c281"/>
+<use href="#c282"/>
+<use href="#c283"/>
+<use href="#c284"/>
+<use href="#c285"/>
+<use href="#c286"/>
+<use href="#c287"/>
+<use href="#c288"/>
+<use href="#c289"/>
+<use href="#c290"/>
+<use href="#c291"/>
+<use href="#c292"/>
+<use href="#c293"/>
+<use href="#c294"/>
+<use href="#c295"/>
+<use href="#c296"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c298"/>
+<use href="#c149"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.711538;0.720000;1" repeatCount="indefinite"/>
+<use href="#c84"/>
+<use href="#c85"/>
+<use href="#c86"/>
+<use href="#c87"/>
+<use href="#c88"/>
+<use href="#c89"/>
+<use href="#c90"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c94"/>
+<use href="#c299"/>
+<use href="#c275"/>
+<use href="#c276"/>
+<use href="#c277"/>
+<use href="#c99"/>
+<use href="#c129"/>
+<use href="#c130"/>
+<use href="#c300"/>
+<use href="#c301"/>
+<use href="#c302"/>
+<use href="#c303"/>
+<use href="#c304"/>
+<use href="#c305"/>
+<use href="#c306"/>
+<use href="#c307"/>
+<use href="#c308"/>
+<use href="#c309"/>
+<use href="#c310"/>
+<use href="#c311"/>
+<use href="#c312"/>
+<use href="#c313"/>
+<use href="#c314"/>
+<use href="#c315"/>
+<use href="#c316"/>
+<use href="#c317"/>
+<use href="#c318"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c319"/>
+<use href="#c174"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.720000;0.727154;1" repeatCount="indefinite"/>
+<use href="#c84"/>
+<use href="#c85"/>
+<use href="#c86"/>
+<use href="#c87"/>
+<use href="#c88"/>
+<use href="#c89"/>
+<use href="#c90"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c94"/>
+<use href="#c320"/>
+<use href="#c275"/>
+<use href="#c276"/>
+<use href="#c277"/>
+<use href="#c99"/>
+<use href="#c129"/>
+<use href="#c130"/>
+<use href="#c300"/>
+<use href="#c301"/>
+<use href="#c302"/>
+<use href="#c105"/>
+<use href="#c106"/>
+<use href="#c107"/>
+<use href="#c321"/>
+<use href="#c322"/>
+<use href="#c323"/>
+<use href="#c324"/>
+<use href="#c325"/>
+<use href="#c326"/>
+<use href="#c327"/>
+<use href="#c328"/>
+<use href="#c329"/>
+<use href="#c117"/>
+<use href="#c118"/>
+<use href="#c119"/>
+<use href="#c120"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c330"/>
+<use href="#c190"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.727154;0.735615;1" repeatCount="indefinite"/>
+<use href="#c89"/>
+<use href="#c331"/>
+<use href="#c91"/>
+<use href="#c92"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c262"/>
+<use href="#c263"/>
+<use href="#c264"/>
+<use href="#c265"/>
+<use href="#c266"/>
+<use href="#c332"/>
+<use href="#c333"/>
+<use href="#c334"/>
+<use href="#c335"/>
+<use href="#c336"/>
+<use href="#c291"/>
+<use href="#c292"/>
+<use href="#c293"/>
+<use href="#c316"/>
+<use href="#c317"/>
+<use href="#c318"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c337"/>
+<use href="#c338"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.735615;0.742769;1" repeatCount="indefinite"/>
+<use href="#c91"/>
+<use href="#c339"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c262"/>
+<use href="#c263"/>
+<use href="#c264"/>
+<use href="#c265"/>
+<use href="#c266"/>
+<use href="#c267"/>
+<use href="#c268"/>
+<use href="#c340"/>
+<use href="#c341"/>
+<use href="#c342"/>
+<use href="#c343"/>
+<use href="#c344"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c345"/>
+<use href="#c346"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.742769;0.751231;1" repeatCount="indefinite"/>
+<use href="#c91"/>
+<use href="#c339"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c262"/>
+<use href="#c263"/>
+<use href="#c264"/>
+<use href="#c265"/>
+<use href="#c266"/>
+<use href="#c267"/>
+<use href="#c268"/>
+<use href="#c340"/>
+<use href="#c341"/>
+<use href="#c342"/>
+<use href="#c343"/>
+<use href="#c344"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c347"/>
+<use href="#c348"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.751231;0.759615;1" repeatCount="indefinite"/>
+<use href="#c91"/>
+<use href="#c339"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c262"/>
+<use href="#c263"/>
+<use href="#c264"/>
+<use href="#c265"/>
+<use href="#c266"/>
+<use href="#c267"/>
+<use href="#c268"/>
+<use href="#c340"/>
+<use href="#c341"/>
+<use href="#c342"/>
+<use href="#c343"/>
+<use href="#c344"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c349"/>
+<use href="#c350"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.759615;0.766846;1" repeatCount="indefinite"/>
+<use href="#c91"/>
+<use href="#c339"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c262"/>
+<use href="#c263"/>
+<use href="#c264"/>
+<use href="#c265"/>
+<use href="#c266"/>
+<use href="#c267"/>
+<use href="#c268"/>
+<use href="#c340"/>
+<use href="#c341"/>
+<use href="#c342"/>
+<use href="#c343"/>
+<use href="#c344"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c351"/>
+<use href="#c192"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.766846;0.802923;1" repeatCount="indefinite"/>
+<use href="#c91"/>
+<use href="#c339"/>
+<use href="#c93"/>
+<use href="#c0"/>
+<use href="#c1"/>
+<use href="#c2"/>
+<use href="#c247"/>
+<use href="#c248"/>
+<use href="#c249"/>
+<use href="#c250"/>
+<use href="#c251"/>
+<use href="#c254"/>
+<use href="#c255"/>
+<use href="#c256"/>
+<use href="#c257"/>
+<use href="#c258"/>
+<use href="#c259"/>
+<use href="#c260"/>
+<use href="#c261"/>
+<use href="#c262"/>
+<use href="#c263"/>
+<use href="#c264"/>
+<use href="#c265"/>
+<use href="#c266"/>
+<use href="#c267"/>
+<use href="#c268"/>
+<use href="#c340"/>
+<use href="#c341"/>
+<use href="#c342"/>
+<use href="#c343"/>
+<use href="#c344"/>
+<use href="#c297"/>
+<use href="#c80"/>
+<use href="#c352"/>
+<use href="#c194"/>
+<use href="#c124"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.802923;0.822154;1" repeatCount="indefinite"/>
+<use href="#c353"/>
+<use href="#c354"/>
+<use href="#c355"/>
+<use href="#c356"/>
+<use href="#c357"/>
+<use href="#c358"/>
+<use href="#c359"/>
+<use href="#c360"/>
+<use href="#c361"/>
+<use href="#c362"/>
+<use href="#c363"/>
+<use href="#c364"/>
+<use href="#c365"/>
+<use href="#c366"/>
+<use href="#c367"/>
+<use href="#c368"/>
+<use href="#c369"/>
+<use href="#c370"/>
+<use href="#c371"/>
+<use href="#c372"/>
+<use href="#c373"/>
+<use href="#c374"/>
+<use href="#c375"/>
+<use href="#c376"/>
+<use href="#c377"/>
+<use href="#c378"/>
+<use href="#c379"/>
+<use href="#c380"/>
+<use href="#c381"/>
+<use href="#c382"/>
+<use href="#c383"/>
+<use href="#c384"/>
+<use href="#c385"/>
+<use href="#c386"/>
+<use href="#c387"/>
+<use href="#c388"/>
+<use href="#c389"/>
+<use href="#c390"/>
+<use href="#c391"/>
+<use href="#c392"/>
+<use href="#c393"/>
+<use href="#c394"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.822154;0.897846;1" repeatCount="indefinite"/>
+<use href="#c353"/>
+<use href="#c354"/>
+<use href="#c355"/>
+<use href="#c356"/>
+<use href="#c357"/>
+<use href="#c358"/>
+<use href="#c359"/>
+<use href="#c360"/>
+<use href="#c361"/>
+<use href="#c362"/>
+<use href="#c363"/>
+<use href="#c364"/>
+<use href="#c365"/>
+<use href="#c366"/>
+<use href="#c395"/>
+<use href="#c368"/>
+<use href="#c396"/>
+<use href="#c370"/>
+<use href="#c371"/>
+<use href="#c397"/>
+<use href="#c398"/>
+<use href="#c373"/>
+<use href="#c374"/>
+<use href="#c375"/>
+<use href="#c376"/>
+<use href="#c377"/>
+<use href="#c378"/>
+<use href="#c379"/>
+<use href="#c380"/>
+<use href="#c381"/>
+<use href="#c382"/>
+<use href="#c383"/>
+<use href="#c384"/>
+<use href="#c385"/>
+<use href="#c386"/>
+<use href="#c387"/>
+<use href="#c388"/>
+<use href="#c389"/>
+<use href="#c390"/>
+<use href="#c391"/>
+<use href="#c392"/>
+<use href="#c393"/>
+<use href="#c394"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;hidden;hidden" keyTimes="0;0.897846;0.978385;1" repeatCount="indefinite"/>
+<use href="#c353"/>
+<use href="#c354"/>
+<use href="#c355"/>
+<use href="#c356"/>
+<use href="#c357"/>
+<use href="#c358"/>
+<use href="#c359"/>
+<use href="#c360"/>
+<use href="#c361"/>
+<use href="#c362"/>
+<use href="#c363"/>
+<use href="#c364"/>
+<use href="#c365"/>
+<use href="#c366"/>
+<use href="#c399"/>
+<use href="#c400"/>
+<use href="#c401"/>
+<use href="#c370"/>
+<use href="#c371"/>
+<use href="#c397"/>
+<use href="#c402"/>
+<use href="#c398"/>
+<use href="#c373"/>
+<use href="#c374"/>
+<use href="#c375"/>
+<use href="#c376"/>
+<use href="#c377"/>
+<use href="#c378"/>
+<use href="#c379"/>
+<use href="#c380"/>
+<use href="#c381"/>
+<use href="#c382"/>
+<use href="#c383"/>
+<use href="#c384"/>
+<use href="#c385"/>
+<use href="#c386"/>
+<use href="#c387"/>
+<use href="#c388"/>
+<use href="#c389"/>
+<use href="#c390"/>
+<use href="#c391"/>
+<use href="#c392"/>
+<use href="#c393"/>
+<use href="#c394"/>
+</g>
+<g visibility="hidden"><animate attributeName="visibility" dur="13.0000s" calcMode="discrete" values="hidden;visible;visible" keyTimes="0;0.978385;1" repeatCount="indefinite"/>
+<use href="#c353"/>
+<use href="#c354"/>
+<use href="#c355"/>
+<use href="#c356"/>
+<use href="#c357"/>
+<use href="#c358"/>
+<use href="#c359"/>
+<use href="#c360"/>
+<use href="#c361"/>
+<use href="#c362"/>
+<use href="#c363"/>
+<use href="#c364"/>
+<use href="#c365"/>
+<use href="#c366"/>
+<use href="#c403"/>
+<use href="#c368"/>
+<use href="#c404"/>
+<use href="#c370"/>
+<use href="#c371"/>
+<use href="#c405"/>
+<use href="#c406"/>
+<use href="#c402"/>
+<use href="#c398"/>
+<use href="#c373"/>
+<use href="#c374"/>
+<use href="#c375"/>
+<use href="#c376"/>
+<use href="#c377"/>
+<use href="#c378"/>
+<use href="#c379"/>
+<use href="#c380"/>
+<use href="#c381"/>
+<use href="#c382"/>
+<use href="#c383"/>
+<use href="#c384"/>
+<use href="#c385"/>
+<use href="#c386"/>
+<use href="#c387"/>
+<use href="#c388"/>
+<use href="#c389"/>
+<use href="#c390"/>
+<use href="#c391"/>
+<use href="#c392"/>
+<use href="#c393"/>
+<use href="#c394"/>
+</g>
+</g>
+</svg>

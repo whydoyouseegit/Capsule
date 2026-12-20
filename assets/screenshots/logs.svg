@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1008" height="450" viewBox="0 0 1008 450" role="img" aria-labelledby="title description">
+<title id="title">Capsule 0.4.1 / Logs</title>
+<desc id="description">Windows ConPTY recording, 112 columns and 25 rows. Isolated session. No saved projects.</desc>
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,Consolas,monospace" font-size="15" xml:space="preserve">
+<rect x="0" y="432" width="1008" height="18" fill="#181818"/>
+<text x="18" y="14" fill="#d5fa45" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text>
+<text x="108" y="14" fill="#808080" textLength="72" lengthAdjust="spacingAndGlyphs">0.4.1&#160;&#160;/</text>
+<text x="198" y="14" fill="#f5f1e8" font-weight="bold" textLength="36" lengthAdjust="spacingAndGlyphs">Logs</text>
+<text x="666" y="14" fill="#ffc56b" textLength="243" lengthAdjust="spacingAndGlyphs">▦ Docker Engine unavailable</text>
+<text x="936" y="14" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">AI off</text>
+<text x="0" y="32" fill="#303030" textLength="1008" lengthAdjust="spacingAndGlyphs">────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="9" y="50" fill="#91d875" font-weight="bold" textLength="54" lengthAdjust="spacingAndGlyphs">FOLLOW</text>
+<text x="81" y="50" fill="#808080" textLength="45" lengthAdjust="spacingAndGlyphs">0 / 0</text>
+<text x="180" y="50" fill="#d5fa45" textLength="216" lengthAdjust="spacingAndGlyphs">All sources&#160;&#160;&#160;All levels</text>
+<text x="9" y="392" fill="#a2a2a2" textLength="360" lengthAdjust="spacingAndGlyphs">Select an application to follow its logs</text>
+<text x="396" y="392" fill="#808080" textLength="567" lengthAdjust="spacingAndGlyphs">Space pause&#160;&#160;&#160;f follow&#160;&#160;&#160;w wrap&#160;&#160;&#160;t time&#160;&#160;&#160;j JSON&#160;&#160;&#160;u reconnect</text>
+<text x="9" y="410" fill="#a2a2a2" textLength="891" lengthAdjust="spacingAndGlyphs">/ find&#160;&#160;&#160;r regex&#160;&#160;&#160;c source&#160;&#160;&#160;l level&#160;&#160;&#160;x clear&#160;&#160;&#160;e/E errors&#160;&#160;&#160;v select&#160;&#160;&#160;y copy&#160;&#160;&#160;o export&#160;&#160;&#160;A ask</text>
+<text x="18" y="428" fill="#808080" textLength="297" lengthAdjust="spacingAndGlyphs">Ctrl+P&#160;&#160;Commands&#160;&#160;&#160;&#160;&#160;Tab&#160;&#160;Screens</text>
+<text x="9" y="446" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="27" y="446" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Home</text>
+<text x="81" y="446" fill="#d5fa45" font-weight="bold" textLength="63" lengthAdjust="spacingAndGlyphs">Shift+A</text>
+<text x="153" y="446" fill="#a2a2a2" textLength="63" lengthAdjust="spacingAndGlyphs">Analyze</text>
+<text x="234" y="446" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="252" y="446" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">Search</text>
+<text x="324" y="446" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">?</text>
+<text x="342" y="446" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Help</text>
+<text x="396" y="446" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">Q</text>
+<text x="414" y="446" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Quit</text>
+</g>
+</svg>

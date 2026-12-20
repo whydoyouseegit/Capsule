@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720">
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,monospace" font-size="15" xml:space="preserve">
+<text x="0" y="14" fill="#a78bfa" font-weight="700" textLength="99" lengthAdjust="spacingAndGlyphs">  ◈ Capsule</text>
+<text x="108" y="14" fill="#a3a3a3" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs">0.4.0</text>
+<text x="153" y="14" fill="#737373" font-weight="400" textLength="27" lengthAdjust="spacingAndGlyphs">  /</text>
+<text x="198" y="14" fill="#f5f5f5" font-weight="700" textLength="108" lengthAdjust="spacingAndGlyphs">Intelligence</text>
+<text x="1062" y="14" fill="#fbbf24" font-weight="400" textLength="243" lengthAdjust="spacingAndGlyphs">● Docker Engine unavailable</text>
+<text x="1332" y="14" fill="#a78bfa" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">AI  Ollama</text>
+<text x="0" y="32" fill="#333333" font-weight="400" textLength="1440" lengthAdjust="spacingAndGlyphs">────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<rect x="0" y="36" width="99" height="18" fill="#181818"/>
+<text x="0" y="50" fill="#737373" font-weight="700" textLength="99" lengthAdjust="spacingAndGlyphs">  WORKSPACE</text>
+<rect x="99" y="36" width="90" height="18" fill="#181818"/>
+<rect x="207" y="36" width="81" height="18" fill="#181818"/>
+<text x="207" y="50" fill="#a78bfa" font-weight="700" textLength="63" lengthAdjust="spacingAndGlyphs"> broken</text>
+<rect x="288" y="36" width="54" height="18" fill="#181818"/>
+<text x="288" y="50" fill="#f5f5f5" font-weight="400" textLength="54" lengthAdjust="spacingAndGlyphs">Ollama</text>
+<rect x="342" y="36" width="117" height="18" fill="#181818"/>
+<text x="342" y="50" fill="#a3a3a3" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs"> / qwen2.5:3b</text>
+<rect x="459" y="36" width="972" height="18" fill="#181818"/>
+<rect x="0" y="54" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="54" width="117" height="18" fill="#181818"/>
+<text x="1143" y="68" fill="#f5f5f5" font-weight="700" textLength="117" lengthAdjust="spacingAndGlyphs"> Conversation</text>
+<rect x="1260" y="54" width="171" height="18" fill="#181818"/>
+<rect x="0" y="72" width="189" height="18" fill="#181818"/>
+<text x="0" y="86" fill="#a3a3a3" font-weight="400" textLength="126" lengthAdjust="spacingAndGlyphs">  1  Dashboard</text>
+<text x="207" y="86" fill="#a78bfa" font-weight="700" textLength="27" lengthAdjust="spacingAndGlyphs">You</text>
+<rect x="1143" y="72" width="99" height="18" fill="#181818"/>
+<text x="1143" y="86" fill="#a3a3a3" font-weight="400" textLength="63" lengthAdjust="spacingAndGlyphs"> Access</text>
+<rect x="1242" y="72" width="72" height="18" fill="#181818"/>
+<text x="1242" y="86" fill="#60a5fa" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs">Loopback</text>
+<rect x="1314" y="72" width="117" height="18" fill="#181818"/>
+<rect x="0" y="90" width="189" height="18" fill="#181818"/>
+<text x="207" y="104" fill="#a3a3a3" font-weight="400" textLength="684" lengthAdjust="spacingAndGlyphs">Compare .nvmrc with package.json. What Node version should I choose and why?</text>
+<rect x="1143" y="90" width="99" height="18" fill="#181818"/>
+<text x="1143" y="104" fill="#a3a3a3" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs"> History</text>
+<rect x="1242" y="90" width="189" height="18" fill="#181818"/>
+<text x="1242" y="104" fill="#f5f5f5" font-weight="400" textLength="126" lengthAdjust="spacingAndGlyphs">Stored locally</text>
+<rect x="0" y="108" width="189" height="18" fill="#181818"/>
+<text x="0" y="122" fill="#a3a3a3" font-weight="400" textLength="153" lengthAdjust="spacingAndGlyphs">  2  Applications</text>
+<rect x="1143" y="108" width="99" height="18" fill="#181818"/>
+<text x="1143" y="122" fill="#a3a3a3" font-weight="400" textLength="54" lengthAdjust="spacingAndGlyphs"> Turns</text>
+<rect x="1242" y="108" width="189" height="18" fill="#181818"/>
+<text x="1242" y="122" fill="#f5f5f5" font-weight="400" textLength="9" lengthAdjust="spacingAndGlyphs">1</text>
+<rect x="0" y="126" width="189" height="18" fill="#181818"/>
+<text x="207" y="140" fill="#60a5fa" font-weight="700" textLength="108" lengthAdjust="spacingAndGlyphs">Intelligence</text>
+<rect x="1143" y="126" width="288" height="18" fill="#181818"/>
+<rect x="0" y="144" width="189" height="18" fill="#181818"/>
+<text x="0" y="158" fill="#a3a3a3" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs">  3  Services</text>
+<text x="189" y="158" fill="#f5f5f5" font-weight="400" textLength="936" lengthAdjust="spacingAndGlyphs">  The Node version specified in the .nvmrc file is &#x27;&gt;999&#x27;, which is higher than the engines node version</text>
+<rect x="1143" y="144" width="117" height="18" fill="#181818"/>
+<text x="1143" y="158" fill="#a78bfa" font-weight="700" textLength="117" lengthAdjust="spacingAndGlyphs"> Token budget</text>
+<rect x="1260" y="144" width="171" height="18" fill="#181818"/>
+<rect x="0" y="162" width="189" height="18" fill="#181818"/>
+<text x="189" y="176" fill="#f5f5f5" font-weight="400" textLength="936" lengthAdjust="spacingAndGlyphs">  requirement of &#x27;&gt;=22&#x27; in the package.json file. Therefore, the Node version should be chosen as &#x27;&gt;=22&#x27;</text>
+<rect x="1143" y="162" width="99" height="18" fill="#181818"/>
+<text x="1143" y="176" fill="#a3a3a3" font-weight="400" textLength="81" lengthAdjust="spacingAndGlyphs"> Requests</text>
+<rect x="1242" y="162" width="189" height="18" fill="#181818"/>
+<text x="1242" y="176" fill="#f5f5f5" font-weight="400" textLength="54" lengthAdjust="spacingAndGlyphs">0 / 12</text>
+<rect x="0" y="180" width="189" height="18" fill="#181818"/>
+<text x="0" y="194" fill="#a3a3a3" font-weight="400" textLength="126" lengthAdjust="spacingAndGlyphs">  4  Resources</text>
+<text x="189" y="194" fill="#f5f5f5" font-weight="400" textLength="414" lengthAdjust="spacingAndGlyphs">  to align with the package.json requirements.</text>
+<rect x="1143" y="180" width="99" height="18" fill="#181818"/>
+<text x="1143" y="194" fill="#a3a3a3" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs"> Budget*</text>
+<rect x="1242" y="180" width="189" height="18" fill="#181818"/>
+<text x="1242" y="194" fill="#f5f5f5" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">0 / 120000</text>
+<rect x="0" y="198" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="198" width="99" height="18" fill="#181818"/>
+<text x="1143" y="212" fill="#a3a3a3" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs"> Context</text>
+<rect x="1242" y="198" width="189" height="18" fill="#181818"/>
+<text x="1242" y="212" fill="#f5f5f5" font-weight="400" textLength="81" lengthAdjust="spacingAndGlyphs">4096 est.</text>
+<rect x="0" y="216" width="189" height="18" fill="#181818"/>
+<text x="0" y="230" fill="#a3a3a3" font-weight="400" textLength="81" lengthAdjust="spacingAndGlyphs">  5  Logs</text>
+<rect x="1143" y="216" width="180" height="18" fill="#181818"/>
+<text x="1143" y="230" fill="#737373" font-weight="400" textLength="180" lengthAdjust="spacingAndGlyphs"> *Includes estimates</text>
+<rect x="1323" y="216" width="108" height="18" fill="#181818"/>
+<rect x="0" y="234" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="234" width="288" height="18" fill="#181818"/>
+<rect x="0" y="252" width="189" height="18" fill="#181818"/>
+<text x="0" y="266" fill="#a3a3a3" font-weight="400" textLength="144" lengthAdjust="spacingAndGlyphs">  6  Environment</text>
+<rect x="1143" y="252" width="180" height="18" fill="#181818"/>
+<text x="1143" y="266" fill="#a78bfa" font-weight="700" textLength="180" lengthAdjust="spacingAndGlyphs"> Quick actions   [A]</text>
+<rect x="1323" y="252" width="108" height="18" fill="#181818"/>
+<rect x="0" y="270" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="270" width="180" height="18" fill="#181818"/>
+<text x="1143" y="284" fill="#a3a3a3" font-weight="400" textLength="180" lengthAdjust="spacingAndGlyphs"> Explain application</text>
+<rect x="1323" y="270" width="108" height="18" fill="#181818"/>
+<rect x="0" y="288" width="189" height="18" fill="#212121"/>
+<text x="0" y="302" fill="#a78bfa" font-weight="700" textLength="153" lengthAdjust="spacingAndGlyphs">▎ 7  Intelligence</text>
+<rect x="1143" y="288" width="198" height="18" fill="#181818"/>
+<text x="1143" y="302" fill="#a3a3a3" font-weight="400" textLength="198" lengthAdjust="spacingAndGlyphs"> Analyze recent errors</text>
+<rect x="1341" y="288" width="90" height="18" fill="#181818"/>
+<rect x="0" y="306" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="306" width="225" height="18" fill="#181818"/>
+<text x="1143" y="320" fill="#a3a3a3" font-weight="400" textLength="225" lengthAdjust="spacingAndGlyphs"> Diagnose startup failure</text>
+<rect x="1368" y="306" width="63" height="18" fill="#181818"/>
+<rect x="0" y="324" width="189" height="18" fill="#181818"/>
+<text x="0" y="338" fill="#a3a3a3" font-weight="400" textLength="108" lengthAdjust="spacingAndGlyphs">  8  Patches</text>
+<rect x="1143" y="324" width="153" height="18" fill="#181818"/>
+<text x="1143" y="338" fill="#a3a3a3" font-weight="400" textLength="153" lengthAdjust="spacingAndGlyphs"> Explain services</text>
+<rect x="1296" y="324" width="135" height="18" fill="#181818"/>
+<rect x="0" y="342" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="342" width="189" height="18" fill="#181818"/>
+<text x="1143" y="356" fill="#a3a3a3" font-weight="400" textLength="189" lengthAdjust="spacingAndGlyphs"> Suggest improvements</text>
+<rect x="1332" y="342" width="99" height="18" fill="#181818"/>
+<rect x="0" y="360" width="189" height="18" fill="#181818"/>
+<text x="0" y="374" fill="#a3a3a3" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs">  9  Settings</text>
+<rect x="1143" y="360" width="279" height="18" fill="#181818"/>
+<text x="1143" y="374" fill="#a3a3a3" font-weight="400" textLength="279" lengthAdjust="spacingAndGlyphs"> Generate capsule configuration</text>
+<rect x="1422" y="360" width="9" height="18" fill="#181818"/>
+<rect x="0" y="378" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="378" width="180" height="18" fill="#181818"/>
+<text x="1143" y="392" fill="#a3a3a3" font-weight="400" textLength="180" lengthAdjust="spacingAndGlyphs"> Review latest patch</text>
+<rect x="1323" y="378" width="108" height="18" fill="#181818"/>
+<rect x="0" y="396" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="396" width="288" height="18" fill="#181818"/>
+<rect x="0" y="414" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="414" width="288" height="18" fill="#181818"/>
+<rect x="0" y="432" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="432" width="288" height="18" fill="#181818"/>
+<rect x="0" y="450" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="450" width="288" height="18" fill="#181818"/>
+<rect x="0" y="468" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="468" width="288" height="18" fill="#181818"/>
+<rect x="0" y="486" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="486" width="288" height="18" fill="#181818"/>
+<rect x="0" y="504" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="504" width="288" height="18" fill="#181818"/>
+<rect x="0" y="522" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="522" width="288" height="18" fill="#181818"/>
+<rect x="0" y="540" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="540" width="288" height="18" fill="#181818"/>
+<rect x="0" y="558" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="558" width="288" height="18" fill="#181818"/>
+<rect x="0" y="576" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="576" width="288" height="18" fill="#181818"/>
+<rect x="0" y="594" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="594" width="288" height="18" fill="#181818"/>
+<rect x="0" y="612" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="612" width="288" height="18" fill="#181818"/>
+<rect x="0" y="630" width="117" height="18" fill="#181818"/>
+<text x="0" y="644" fill="#a78bfa" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs">  ^P Commands</text>
+<rect x="117" y="630" width="72" height="18" fill="#181818"/>
+<rect x="1143" y="630" width="288" height="18" fill="#181818"/>
+<rect x="0" y="648" width="81" height="18" fill="#181818"/>
+<text x="0" y="662" fill="#a3a3a3" font-weight="400" textLength="81" lengthAdjust="spacingAndGlyphs">  ?  Help</text>
+<rect x="81" y="648" width="108" height="18" fill="#181818"/>
+<text x="207" y="662" fill="#737373" font-weight="400" textLength="369" lengthAdjust="spacingAndGlyphs">Read-only chat / proposals require review</text>
+<rect x="0" y="666" width="189" height="18" fill="#181818"/>
+<text x="207" y="680" fill="#a3a3a3" font-weight="400" textLength="819" lengthAdjust="spacingAndGlyphs">I Ask   A Actions   P Provider   M Model   L List models   H History   X Clear   F Failures</text>
+<text x="0" y="698" fill="#737373" font-weight="400" textLength="522" lengthAdjust="spacingAndGlyphs">  Ctrl+P  Commands     Tab  Navigation     [ ]  Switch app</text>
+<rect x="0" y="702" width="9" height="18" fill="#181818"/>
+<rect x="9" y="702" width="27" height="18" fill="#181818"/>
+<text x="9" y="716" fill="#a78bfa" font-weight="700" textLength="27" lengthAdjust="spacingAndGlyphs">Tab</text>
+<rect x="36" y="702" width="63" height="18" fill="#181818"/>
+<text x="36" y="716" fill="#a3a3a3" font-weight="400" textLength="63" lengthAdjust="spacingAndGlyphs"> Panels</text>
+<rect x="99" y="702" width="18" height="18" fill="#181818"/>
+<rect x="117" y="702" width="9" height="18" fill="#181818"/>
+<text x="117" y="716" fill="#a78bfa" font-weight="700" textLength="9" lengthAdjust="spacingAndGlyphs">?</text>
+<rect x="126" y="702" width="45" height="18" fill="#181818"/>
+<text x="126" y="716" fill="#a3a3a3" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs"> Help</text>
+<rect x="171" y="702" width="18" height="18" fill="#181818"/>
+<rect x="189" y="702" width="9" height="18" fill="#181818"/>
+<text x="189" y="716" fill="#a78bfa" font-weight="700" textLength="9" lengthAdjust="spacingAndGlyphs">Q</text>
+<rect x="198" y="702" width="45" height="18" fill="#181818"/>
+<text x="198" y="716" fill="#a3a3a3" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs"> Quit</text>
+<rect x="243" y="702" width="1197" height="18" fill="#181818"/>
+<text x="243" y="716" fill="#f5f5f5" font-weight="400" textLength="1188" lengthAdjust="spacingAndGlyphs">                                                                                                                              broken</text>
+</g></svg>

@@ -1,0 +1,45 @@
+[package]
+name = "capsule-cli"
+description = "Inspect projects and manage local Docker applications from the CLI or terminal dashboard"
+readme = "../../README.md"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "capsule"
+path = "src/main.rs"
+
+[[bin]]
+name = "cap"
+path = "src/cap.rs"
+
+[dependencies]
+capsule-tui.workspace = true
+capsule-ai.workspace = true
+capsule-patches.workspace = true
+capsule-context.workspace = true
+dialoguer.workspace = true
+console.workspace = true
+uuid.workspace = true
+serde_yaml_ng.workspace = true
+tempfile.workspace = true
+capsule-services.workspace = true
+clap_complete.workspace = true
+capsule-core.workspace = true
+capsule-detect.workspace = true
+capsule-security.workspace = true
+capsule-runtime.workspace = true
+capsule-terminal.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+open.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing-subscriber.workspace = true
+
+
+
+[lints]
+workspace = true

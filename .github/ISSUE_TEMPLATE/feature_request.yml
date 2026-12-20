@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to a Capsule workflow.
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the workflow and the part that gets in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should Capsule behave?
+      description: A short command, keyboard sequence or example output can clarify the proposal. Use synthetic data.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current workarounds or alternatives
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Compatibility, privacy and permissions
+      description: Mention any effects on existing projects, offline use, confirmations or sensitive information.

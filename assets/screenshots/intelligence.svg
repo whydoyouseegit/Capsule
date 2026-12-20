@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1125" height="576" viewBox="0 0 1125 576">
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,monospace" font-size="15" xml:space="preserve">
+<text x="36" y="32" fill="#d5fa45" font-weight="700" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text>
+<text x="117" y="32" fill="#808080" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs">&#160;&#160;v0.4.1</text>
+<text x="189" y="32" fill="#a2a2a2" font-weight="400" textLength="180" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;~\Desktop\Capsule</text>
+<text x="837" y="32" fill="#ffc56b" font-weight="400" textLength="162" lengthAdjust="spacingAndGlyphs">Docker unavailable</text>
+<text x="999" y="32" fill="#a2a2a2" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;Ollama</text>
+<text x="36" y="68" fill="#d5fa45" font-weight="400" textLength="9" lengthAdjust="spacingAndGlyphs">◈</text>
+<text x="54" y="68" fill="#f5f1e8" font-weight="700" textLength="108" lengthAdjust="spacingAndGlyphs">Intelligence</text>
+<text x="36" y="86" fill="#a2a2a2" font-weight="400" textLength="864" lengthAdjust="spacingAndGlyphs">&#160;&#160;What blocked startup? Cite only the literal error in the saved report. Give a short next step.</text>
+<text x="54" y="104" fill="#d5fa45" font-weight="700" textLength="63" lengthAdjust="spacingAndGlyphs">Capsule</text>
+<text x="144" y="104" fill="#808080" font-weight="400" textLength="252" lengthAdjust="spacingAndGlyphs">566 in / 102 out / 668 total</text>
+<text x="54" y="122" fill="#f5f1e8" font-weight="400" textLength="981" lengthAdjust="spacingAndGlyphs">The startup was blocked due to the Docker Engine being unavailable. The project requires Docker to be started</text>
+<text x="54" y="140" fill="#f5f1e8" font-weight="400" textLength="981" lengthAdjust="spacingAndGlyphs">locally or configured properly. A suggestion is to run capsule doctor and review the project&#x27;s Docker policy.</text>
+<text x="54" y="158" fill="#d5fa45" font-weight="700" textLength="72" lengthAdjust="spacingAndGlyphs">Evidence</text>
+<text x="54" y="176" fill="#f5f1e8" font-weight="400" textLength="729" lengthAdjust="spacingAndGlyphs">- Docker Engine is unavailable. Start a local Linux engine and run capsule doctor</text>
+<text x="54" y="194" fill="#f5f1e8" font-weight="400" textLength="153" lengthAdjust="spacingAndGlyphs">- capsule-runtime</text>
+<text x="54" y="212" fill="#f5f1e8" font-weight="400" textLength="108" lengthAdjust="spacingAndGlyphs">- node: &gt;=22</text>
+<text x="54" y="230" fill="#f5f1e8" font-weight="400" textLength="99" lengthAdjust="spacingAndGlyphs">- node:http</text>
+<text x="54" y="248" fill="#f5f1e8" font-weight="400" textLength="468" lengthAdjust="spacingAndGlyphs">Omitted 1 references outside the disclosed excerpts.</text>
+<text x="54" y="266" fill="#d5fa45" font-weight="700" textLength="45" lengthAdjust="spacingAndGlyphs">Files</text>
+<text x="54" y="284" fill="#f5f1e8" font-weight="400" textLength="279" lengthAdjust="spacingAndGlyphs">package.json, .nvmrc, server.js</text>
+<text x="54" y="302" fill="#d5fa45" font-weight="700" textLength="108" lengthAdjust="spacingAndGlyphs">Verification</text>
+<text x="54" y="320" fill="#f5f1e8" font-weight="400" textLength="378" lengthAdjust="spacingAndGlyphs">Advice only. No changes applied or tested.</text>
+<text x="36" y="482" fill="#d5fa45" font-weight="400" textLength="99" lengthAdjust="spacingAndGlyphs">^O Collapse</text>
+<text x="171" y="482" fill="#a2a2a2" font-weight="400" textLength="63" lengthAdjust="spacingAndGlyphs">^Y Copy</text>
+<rect x="27" y="486" width="1071" height="18" fill="#1c1c1c"/>
+<rect x="27" y="504" width="27" height="18" fill="#1c1c1c"/>
+<text x="27" y="518" fill="#d5fa45" font-weight="700" textLength="27" lengthAdjust="spacingAndGlyphs">&#160;&#160;›</text>
+<rect x="54" y="504" width="18" height="18" fill="#1c1c1c"/>
+<rect x="72" y="504" width="9" height="18" fill="#1c1c1c"/>
+<text x="72" y="518" fill="#d5fa45" font-weight="400" textLength="9" lengthAdjust="spacingAndGlyphs">▏</text>
+<rect x="81" y="504" width="405" height="18" fill="#1c1c1c"/>
+<text x="81" y="518" fill="#808080" font-weight="400" textLength="405" lengthAdjust="spacingAndGlyphs">Ask about this project or type / for commands</text>
+<rect x="486" y="504" width="612" height="18" fill="#1c1c1c"/>
+<rect x="27" y="522" width="1071" height="18" fill="#1c1c1c"/>
+<text x="45" y="554" fill="#808080" font-weight="400" textLength="333" lengthAdjust="spacingAndGlyphs">/ commands&#160;&#160;&#160;@ projects&#160;&#160;&#160;? shortcuts</text>
+<text x="774" y="554" fill="#a2a2a2" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">qwen2.5:3b</text>
+<text x="864" y="554" fill="#808080" font-weight="400" textLength="126" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;~442 tokens</text>
+<text x="1017" y="554" fill="#ffab62" font-weight="400" textLength="63" lengthAdjust="spacingAndGlyphs">@broken</text>
+</g></svg>

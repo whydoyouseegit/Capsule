@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../docs/capsule.schema.json
+version: 1
+name: hello
+runtime:
+  language: static
+start:
+  port: 8000
+resources:
+  memory: 128M
+  cpu: 0.5

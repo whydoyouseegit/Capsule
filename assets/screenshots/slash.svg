@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="972" height="540" viewBox="0 0 972 540" role="img" aria-labelledby="title description">
+<title id="title">Capsule 0.4.1 / Slash</title>
+<desc id="description">Windows ConPTY recording, 108 columns and 30 rows. Isolated session. No saved projects.</desc>
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,Consolas,monospace" font-size="15" xml:space="preserve">
+<rect x="27" y="270" width="918" height="18" fill="#181818"/>
+<rect x="27" y="288" width="918" height="18" fill="#292929"/>
+<rect x="27" y="306" width="918" height="18" fill="#181818"/>
+<rect x="27" y="324" width="918" height="18" fill="#181818"/>
+<rect x="27" y="342" width="918" height="18" fill="#181818"/>
+<rect x="27" y="360" width="918" height="18" fill="#181818"/>
+<rect x="27" y="378" width="918" height="18" fill="#181818"/>
+<rect x="27" y="396" width="918" height="18" fill="#181818"/>
+<rect x="27" y="414" width="918" height="18" fill="#181818"/>
+<rect x="27" y="432" width="918" height="18" fill="#181818"/>
+<rect x="27" y="450" width="918" height="18" fill="#1c1c1c"/>
+<rect x="27" y="468" width="918" height="18" fill="#1c1c1c"/>
+<rect x="27" y="486" width="918" height="18" fill="#1c1c1c"/>
+<rect x="36" y="27" width="9" height="9" fill="#fbb25f"/>
+<rect x="45" y="18" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="18" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="27" width="9" height="9" fill="#f0c857"/>
+<text x="162" y="32" fill="#d5fa45" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text>
+<text x="261" y="32" fill="#808080" textLength="54" lengthAdjust="spacingAndGlyphs">v0.4.1</text>
+<rect x="36" y="36" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="36" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="36" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="36" width="9" height="18" fill="#f0c857"/>
+<rect x="90" y="45" width="9" height="9" fill="#e4dd50"/>
+<rect x="99" y="36" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="36" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="45" width="9" height="9" fill="#d9f348"/>
+<text x="162" y="50" fill="#f5f1e8" textLength="468" lengthAdjust="spacingAndGlyphs">From repository to running application. One command.</text>
+<rect x="27" y="63" width="9" height="9" fill="#ffab62"/>
+<rect x="36" y="54" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="54" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="54" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="54" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="54" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="54" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="54" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="54" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="54" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="54" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="63" width="9" height="9" fill="#d5fa45"/>
+<rect x="27" y="72" width="9" height="18" fill="#ffab62"/>
+<rect x="36" y="72" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="72" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="72" width="9" height="18" fill="#000000"/>
+<rect x="63" y="72" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="72" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="72" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="72" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="72" width="9" height="18" fill="#000000"/>
+<rect x="108" y="72" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="72" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="72" width="9" height="18" fill="#d5fa45"/>
+<text x="162" y="86" fill="#ffab62" textLength="9" lengthAdjust="spacingAndGlyphs">▱</text>
+<text x="180" y="86" fill="#a2a2a2" textLength="153" lengthAdjust="spacingAndGlyphs">~\Desktop\Capsule</text>
+<rect x="27" y="90" width="9" height="18" fill="#ffab62"/>
+<rect x="36" y="90" width="9" height="18" fill="#fbb25f"/>
+<rect x="45" y="90" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="90" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="90" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="90" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="90" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="90" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="90" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="90" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="90" width="9" height="18" fill="#d9f348"/>
+<rect x="126" y="90" width="9" height="18" fill="#d5fa45"/>
+<text x="162" y="104" fill="#ffc56b" textLength="180" lengthAdjust="spacingAndGlyphs">▦ Docker unavailable</text>
+<text x="378" y="104" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">✦</text>
+<text x="396" y="104" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">AI off</text>
+<text x="486" y="104" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">0 running</text>
+<rect x="36" y="108" width="9" height="9" fill="#fbb25f"/>
+<rect x="45" y="108" width="9" height="18" fill="#f7b95d"/>
+<rect x="54" y="108" width="9" height="18" fill="#f4c15a"/>
+<rect x="63" y="108" width="9" height="18" fill="#f0c857"/>
+<rect x="72" y="108" width="9" height="18" fill="#eccf55"/>
+<rect x="81" y="108" width="9" height="18" fill="#e8d652"/>
+<rect x="90" y="108" width="9" height="18" fill="#e4dd50"/>
+<rect x="99" y="108" width="9" height="18" fill="#e0e44d"/>
+<rect x="108" y="108" width="9" height="18" fill="#ddec4a"/>
+<rect x="117" y="108" width="9" height="9" fill="#d9f348"/>
+<text x="45" y="158" fill="#f5f1e8" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">Get started</text>
+<text x="63" y="194" fill="#ffab62" textLength="90" lengthAdjust="spacingAndGlyphs">/inspect .</text>
+<text x="297" y="194" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Explore the current directory</text>
+<text x="63" y="212" fill="#ffab62" textLength="189" lengthAdjust="spacingAndGlyphs">/run owner/repository</text>
+<text x="297" y="212" fill="#a2a2a2" textLength="207" lengthAdjust="spacingAndGlyphs">Review a GitHub project</text>
+<text x="63" y="230" fill="#ffab62" textLength="117" lengthAdjust="spacingAndGlyphs">/run ./my-app</text>
+<text x="297" y="230" fill="#a2a2a2" textLength="234" lengthAdjust="spacingAndGlyphs">Launch a local application</text>
+<text x="45" y="284" fill="#ffab62" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">Commands</text>
+<text x="846" y="284" fill="#808080" textLength="81" lengthAdjust="spacingAndGlyphs">1–8 of 34</text>
+<text x="36" y="302" fill="#d5fa45" textLength="27" lengthAdjust="spacingAndGlyphs">› ▸</text>
+<text x="81" y="302" fill="#d5fa45" font-weight="bold" textLength="36" lengthAdjust="spacingAndGlyphs">/run</text>
+<text x="207" y="302" fill="#f5f1e8" textLength="243" lengthAdjust="spacingAndGlyphs">Review and launch a project</text>
+<text x="54" y="320" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">⌕</text>
+<text x="81" y="320" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/inspect</text>
+<text x="207" y="320" fill="#a2a2a2" textLength="324" lengthAdjust="spacingAndGlyphs">Inspect a stack and its requirements</text>
+<text x="54" y="338" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▤</text>
+<text x="81" y="338" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/analyze</text>
+<text x="207" y="338" fill="#a2a2a2" textLength="261" lengthAdjust="spacingAndGlyphs">Analyze the project structure</text>
+<text x="54" y="356" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▱</text>
+<text x="81" y="356" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/projects</text>
+<text x="207" y="356" fill="#a2a2a2" textLength="225" lengthAdjust="spacingAndGlyphs">Browse saved applications</text>
+<text x="54" y="374" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▥</text>
+<text x="81" y="374" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">/services</text>
+<text x="207" y="374" fill="#a2a2a2" textLength="243" lengthAdjust="spacingAndGlyphs">Manage databases and caches</text>
+<text x="54" y="392" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▦</text>
+<text x="81" y="392" fill="#f5f1e8" font-weight="bold" textLength="90" lengthAdjust="spacingAndGlyphs">/dashboard</text>
+<text x="207" y="392" fill="#a2a2a2" textLength="252" lengthAdjust="spacingAndGlyphs">Open the workspace dashboard</text>
+<text x="54" y="410" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">▣</text>
+<text x="81" y="410" fill="#f5f1e8" font-weight="bold" textLength="72" lengthAdjust="spacingAndGlyphs">/monitor</text>
+<text x="207" y="410" fill="#a2a2a2" textLength="216" lengthAdjust="spacingAndGlyphs">Explore resource history</text>
+<text x="54" y="428" fill="#a2a2a2" textLength="9" lengthAdjust="spacingAndGlyphs">≣</text>
+<text x="81" y="428" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">/logs</text>
+<text x="207" y="428" fill="#a2a2a2" textLength="288" lengthAdjust="spacingAndGlyphs">Search and follow container logs</text>
+<text x="828" y="428" fill="#ffc56b" textLength="90" lengthAdjust="spacingAndGlyphs">No project</text>
+<text x="45" y="446" fill="#a2a2a2" textLength="540" lengthAdjust="spacingAndGlyphs">/run&#160;&#160;&lt;source&gt; [--path DIR]&#160;&#160;&#160;&#160;&#160;Example&#160;&#160;&#160;/run owner/project</text>
+<text x="45" y="482" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">›</text>
+<text x="72" y="482" fill="#f5f1e8" textLength="9" lengthAdjust="spacingAndGlyphs">/</text>
+<rect x="81" y="468" width="1.125" height="18" fill="#d5fa45"/>
+<text x="45" y="518" fill="#808080" textLength="306" lengthAdjust="spacingAndGlyphs">↑↓ Move&#160;&#160;&#160;Tab Complete&#160;&#160;&#160;Esc Close</text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "prisma-postgres",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "prisma": "6.16.2",
+    "pg": "8.23.1",
+    "express": "4.21.2"
+  }
+}

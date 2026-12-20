@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1134" height="540" viewBox="0 0 1134 540" role="img" aria-labelledby="title description">
+<title id="title">Capsule 0.4.1 / Dashboard</title>
+<desc id="description">Windows ConPTY recording, 126 columns and 30 rows. Isolated test fixture with synthetic saved project metadata. Container state is reported by Capsule.</desc>
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,Consolas,monospace" font-size="15" xml:space="preserve">
+<rect x="1008" y="36" width="117" height="18" fill="#292929"/>
+<rect x="9" y="72" width="1116" height="18" fill="#181818"/>
+<rect x="9" y="90" width="1116" height="18" fill="#181818"/>
+<rect x="9" y="108" width="1116" height="18" fill="#181818"/>
+<rect x="9" y="162" width="1116" height="18" fill="#292929"/>
+<rect x="0" y="522" width="1134" height="18" fill="#181818"/>
+<text x="18" y="14" fill="#d5fa45" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">◈ Capsule</text>
+<text x="108" y="14" fill="#808080" textLength="72" lengthAdjust="spacingAndGlyphs">0.4.1&#160;&#160;/</text>
+<text x="198" y="14" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">Dashboard</text>
+<text x="1062" y="14" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">AI off</text>
+<text x="0" y="32" fill="#303030" textLength="1134" lengthAdjust="spacingAndGlyphs">──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="18" y="50" fill="#ffc56b" textLength="243" lengthAdjust="spacingAndGlyphs">! Docker Engine unavailable</text>
+<text x="288" y="50" fill="#a2a2a2" textLength="180" lengthAdjust="spacingAndGlyphs">4 saved&#160;&#160;&#160;4 services</text>
+<text x="1017" y="50" fill="#f5f1e8" font-weight="bold" textLength="99" lengthAdjust="spacingAndGlyphs">D&#160;&#160;Diagnose</text>
+<text x="27" y="104" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">▣</text>
+<text x="45" y="104" fill="#a2a2a2" textLength="72" lengthAdjust="spacingAndGlyphs">Host CPU</text>
+<text x="135" y="104" fill="#f5f1e8" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">14.4%</text>
+<text x="342" y="104" fill="#91d875" textLength="18" lengthAdjust="spacingAndGlyphs">▂▁</text>
+<text x="396" y="104" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">▥</text>
+<text x="414" y="104" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">Memory</text>
+<text x="486" y="104" fill="#f5f1e8" font-weight="bold" textLength="171" lengthAdjust="spacingAndGlyphs">17.1 GiB / 31.8 GiB</text>
+<rect x="711" y="99" width="9" height="9" fill="#8cc8ff"/>
+<rect x="720" y="99" width="9" height="9" fill="#8cc8ff"/>
+<rect x="729" y="99" width="9" height="9" fill="#8cc8ff"/>
+<text x="774" y="104" fill="#808080" textLength="9" lengthAdjust="spacingAndGlyphs">▰</text>
+<text x="792" y="104" fill="#a2a2a2" textLength="81" lengthAdjust="spacingAndGlyphs">Disk free</text>
+<text x="891" y="104" fill="#f5f1e8" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">603.8 GiB</text>
+<text x="18" y="158" fill="#f5f1e8" font-weight="bold" textLength="108" lengthAdjust="spacingAndGlyphs">Applications</text>
+<text x="144" y="158" fill="#808080" textLength="63" lengthAdjust="spacingAndGlyphs">4 saved</text>
+<text x="18" y="176" fill="#d5fa45" font-weight="bold" textLength="117" lengthAdjust="spacingAndGlyphs">π fixture-api</text>
+<text x="414" y="176" fill="#a2a2a2" font-weight="bold" textLength="279" lengthAdjust="spacingAndGlyphs">FastAPI&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:8000</text>
+<text x="729" y="176" fill="#808080" font-weight="bold" textLength="63" lengthAdjust="spacingAndGlyphs">Unknown</text>
+<text x="18" y="194" fill="#f5f1e8" font-weight="bold" textLength="135" lengthAdjust="spacingAndGlyphs">⬡ fixture-cache</text>
+<text x="414" y="194" fill="#a2a2a2" textLength="279" lengthAdjust="spacingAndGlyphs">Express&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:3001</text>
+<text x="729" y="194" fill="#808080" textLength="63" lengthAdjust="spacingAndGlyphs">Unknown</text>
+<text x="18" y="212" fill="#f5f1e8" font-weight="bold" textLength="126" lengthAdjust="spacingAndGlyphs">π fixture-shop</text>
+<text x="414" y="212" fill="#a2a2a2" textLength="279" lengthAdjust="spacingAndGlyphs">Flask&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:5000</text>
+<text x="729" y="212" fill="#808080" textLength="63" lengthAdjust="spacingAndGlyphs">Unknown</text>
+<text x="18" y="230" fill="#f5f1e8" font-weight="bold" textLength="117" lengthAdjust="spacingAndGlyphs">N fixture-web</text>
+<text x="414" y="230" fill="#a2a2a2" textLength="279" lengthAdjust="spacingAndGlyphs">Next.js&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:3000</text>
+<text x="729" y="230" fill="#808080" textLength="63" lengthAdjust="spacingAndGlyphs">Unknown</text>
+<text x="18" y="518" fill="#808080" textLength="477" lengthAdjust="spacingAndGlyphs">Ctrl+P&#160;&#160;Commands&#160;&#160;&#160;&#160;&#160;Tab&#160;&#160;Screens&#160;&#160;&#160;&#160;&#160;[ ]&#160;&#160;Switch app</text>
+<text x="9" y="536" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="27" y="536" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Home</text>
+<text x="81" y="536" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">N</text>
+<text x="99" y="536" fill="#a2a2a2" textLength="99" lengthAdjust="spacingAndGlyphs">New project</text>
+<text x="216" y="536" fill="#d5fa45" font-weight="bold" textLength="45" lengthAdjust="spacingAndGlyphs">Enter</text>
+<text x="270" y="536" fill="#a2a2a2" textLength="63" lengthAdjust="spacingAndGlyphs">Details</text>
+<text x="351" y="536" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">I</text>
+<text x="369" y="536" fill="#a2a2a2" textLength="63" lengthAdjust="spacingAndGlyphs">Inspect</text>
+<text x="450" y="536" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">A</text>
+<text x="468" y="536" fill="#a2a2a2" textLength="54" lengthAdjust="spacingAndGlyphs">Ask AI</text>
+<text x="540" y="536" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">?</text>
+<text x="558" y="536" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Help</text>
+<text x="612" y="536" fill="#d5fa45" font-weight="bold" textLength="9" lengthAdjust="spacingAndGlyphs">Q</text>
+<text x="630" y="536" fill="#a2a2a2" textLength="36" lengthAdjust="spacingAndGlyphs">Quit</text>
+<text x="1026" y="536" fill="#f5f1e8" textLength="99" lengthAdjust="spacingAndGlyphs">fixture-api</text>
+</g>
+</svg>

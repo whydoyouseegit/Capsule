@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="432" viewBox="0 0 900 432" role="img" aria-labelledby="title description">
+<title id="title">Capsule 0.4.1 / Running</title>
+<desc id="description">Ratatui TestBackend rendering fixture using synthetic lifecycle events. No Docker execution.</desc>
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,Consolas,monospace" font-size="15" xml:space="preserve">
+<text x="0" y="14" fill="#f5f1e8" textLength="864" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&lt;&gt;Capsule&#160;&#160;v0.4.1&#160;&#160;&#160;~\Desktop\Capsule\crates\capsule-tui&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Docker unavailable&#160;&#160;&#160;&#160;AI off</text>
+<text x="0" y="50" fill="#f5f1e8" textLength="621" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&lt;&gt;Test fixture&#160;&#160;&#160;&#160;/&#160;&#160;&#160;&#160;Example launch events, no Docker execution</text>
+<text x="0" y="86" fill="#f5f1e8" textLength="135" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&lt;&gt;Execution</text>
+<text x="0" y="104" fill="#f5f1e8" textLength="270" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&#160;&#160;Build image&#160;&#160;&#160;&#160;&#160;&#160;&#160;Passed</text>
+<text x="0" y="122" fill="#f5f1e8" textLength="270" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&#160;&#160;Start container&#160;&#160;&#160;Passed</text>
+<text x="0" y="140" fill="#f5f1e8" textLength="270" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&#160;&#160;HTTP readiness&#160;&#160;&#160;&#160;200 OK</text>
+<text x="0" y="176" fill="#f5f1e8" textLength="234" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&lt;&gt;fixture-web is ready</text>
+<text x="0" y="356" fill="#f5f1e8" textLength="306" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;Open browser&#160;&#160;&#160;&#160;Logs&#160;&#160;&#160;&#160;Manage</text>
+<text x="0" y="392" fill="#f5f1e8" textLength="396" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&#160;&gt;&#160;&#160;_Type a command or mention a project</text>
+<text x="0" y="428" fill="#f5f1e8" textLength="855" lengthAdjust="spacingAndGlyphs">&#160;&#160;&#160;&#160;&#160;/ commands&#160;&#160;&#160;@ projects&#160;&#160;&#160;? shortcuts&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;@fixture-web</text>
+</g>
+</svg>

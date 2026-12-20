@@ -1,0 +1,20 @@
+[package]
+name = "capsule-terminal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+tokio.workspace = true
+capsule-runtime.workspace = true
+capsule-services.workspace = true
+capsule-core.workspace = true
+capsule-detect.workspace = true
+capsule-security.workspace = true
+anyhow.workspace = true
+console.workspace = true
+dialoguer.workspace = true
+indicatif.workspace = true
+
+[lints]
+workspace = true

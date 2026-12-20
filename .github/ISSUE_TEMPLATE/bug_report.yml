@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a reproducible problem with the CLI, terminal UI or runtime.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For vulnerabilities, follow [the security policy](https://github.com/whydoyouseegit/Capsule/security/policy) privately.
+        Remove credentials, private URLs, environment values and identifying paths from all examples and screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Capsule version
+      description: Copy the output of cap --version or include the commit for a source build.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system and architecture
+      placeholder: Windows 11 x86_64
+    validations:
+      required: true
+  - type: input
+    id: terminal
+    attributes:
+      label: Terminal, shell and window size
+      description: For UI issues, include the theme, icon mode and whether NO_COLOR is set.
+  - type: input
+    id: runtime
+    attributes:
+      label: Docker Engine version or AI provider, if relevant
+      description: Include only public product names and versions. Omit keys and endpoints.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact command or keystrokes and a minimal public or synthetic example.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include the failing step, error code and a short sanitized excerpt if available.
+    validations:
+      required: true

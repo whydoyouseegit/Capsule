@@ -1,0 +1,14 @@
+version: 1
+name: configured
+start:
+  port: 4000
+environment:
+  JWT_SECRET:
+    generate: true
+    secret: true
+  OPENAI_API_KEY:
+    required: true
+    secret: true
+resources:
+  memory: 256M
+  cpu: 0.5

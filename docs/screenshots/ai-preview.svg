@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720">
+<rect width="100%" height="100%" fill="#101010"/>
+<g font-family="Cascadia Mono,DejaVu Sans Mono,monospace" font-size="15" xml:space="preserve">
+<text x="0" y="14" fill="#a78bfa" font-weight="700" textLength="99" lengthAdjust="spacingAndGlyphs">  ◈ Capsule</text>
+<text x="108" y="14" fill="#a3a3a3" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs">0.4.0</text>
+<text x="153" y="14" fill="#737373" font-weight="400" textLength="27" lengthAdjust="spacingAndGlyphs">  /</text>
+<text x="198" y="14" fill="#f5f5f5" font-weight="700" textLength="108" lengthAdjust="spacingAndGlyphs">Intelligence</text>
+<text x="1062" y="14" fill="#fbbf24" font-weight="400" textLength="243" lengthAdjust="spacingAndGlyphs">● Docker Engine unavailable</text>
+<text x="1332" y="14" fill="#a78bfa" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">AI  Ollama</text>
+<text x="0" y="32" fill="#333333" font-weight="400" textLength="1440" lengthAdjust="spacingAndGlyphs">────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<rect x="0" y="36" width="99" height="18" fill="#181818"/>
+<text x="0" y="50" fill="#737373" font-weight="700" textLength="99" lengthAdjust="spacingAndGlyphs">  WORKSPACE</text>
+<rect x="99" y="36" width="90" height="18" fill="#181818"/>
+<rect x="207" y="36" width="81" height="18" fill="#181818"/>
+<text x="207" y="50" fill="#a78bfa" font-weight="700" textLength="63" lengthAdjust="spacingAndGlyphs"> broken</text>
+<rect x="288" y="36" width="54" height="18" fill="#181818"/>
+<text x="288" y="50" fill="#f5f5f5" font-weight="400" textLength="54" lengthAdjust="spacingAndGlyphs">Ollama</text>
+<rect x="342" y="36" width="117" height="18" fill="#181818"/>
+<text x="342" y="50" fill="#a3a3a3" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs"> / qwen2.5:3b</text>
+<rect x="459" y="36" width="972" height="18" fill="#181818"/>
+<rect x="0" y="54" width="189" height="18" fill="#181818"/>
+<text x="207" y="68" fill="#fbbf24" font-weight="700" textLength="423" lengthAdjust="spacingAndGlyphs">Review before sending to http://127.0.0.1:39147</text>
+<rect x="1143" y="54" width="117" height="18" fill="#181818"/>
+<text x="1143" y="68" fill="#f5f5f5" font-weight="700" textLength="117" lengthAdjust="spacingAndGlyphs"> Conversation</text>
+<rect x="1260" y="54" width="171" height="18" fill="#181818"/>
+<rect x="0" y="72" width="189" height="18" fill="#181818"/>
+<text x="0" y="86" fill="#a3a3a3" font-weight="400" textLength="126" lengthAdjust="spacingAndGlyphs">  1  Dashboard</text>
+<text x="207" y="86" fill="#fbbf24" font-weight="700" textLength="531" lengthAdjust="spacingAndGlyphs">3 files / 0 log lines / 436 estimated tokens / 0 redactions</text>
+<rect x="1143" y="72" width="99" height="18" fill="#181818"/>
+<text x="1143" y="86" fill="#a3a3a3" font-weight="400" textLength="63" lengthAdjust="spacingAndGlyphs"> Access</text>
+<rect x="1242" y="72" width="72" height="18" fill="#181818"/>
+<text x="1242" y="86" fill="#60a5fa" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs">Loopback</text>
+<rect x="1314" y="72" width="117" height="18" fill="#181818"/>
+<rect x="0" y="90" width="189" height="18" fill="#181818"/>
+<rect x="1143" y="90" width="99" height="18" fill="#181818"/>
+<text x="1143" y="104" fill="#a3a3a3" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs"> History</text>
+<rect x="1242" y="90" width="189" height="18" fill="#181818"/>
+<text x="1242" y="104" fill="#f5f5f5" font-weight="400" textLength="126" lengthAdjust="spacingAndGlyphs">Stored locally</text>
+<rect x="0" y="108" width="189" height="18" fill="#181818"/>
+<text x="0" y="122" fill="#a3a3a3" font-weight="400" textLength="153" lengthAdjust="spacingAndGlyphs">  2  Applications</text>
+<text x="207" y="122" fill="#a3a3a3" font-weight="400" textLength="9" lengthAdjust="spacingAndGlyphs">{</text>
+<rect x="1143" y="108" width="99" height="18" fill="#181818"/>
+<text x="1143" y="122" fill="#a3a3a3" font-weight="400" textLength="54" lengthAdjust="spacingAndGlyphs"> Turns</text>
+<rect x="1242" y="108" width="189" height="18" fill="#181818"/>
+<text x="1242" y="122" fill="#f5f5f5" font-weight="400" textLength="9" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="0" y="126" width="189" height="18" fill="#181818"/>
+<text x="207" y="140" fill="#a3a3a3" font-weight="400" textLength="108" lengthAdjust="spacingAndGlyphs">  &quot;facts&quot;: {</text>
+<rect x="1143" y="126" width="99" height="18" fill="#181818"/>
+<text x="1143" y="140" fill="#a78bfa" font-weight="700" textLength="99" lengthAdjust="spacingAndGlyphs"> Disclosure</text>
+<rect x="1242" y="126" width="189" height="18" fill="#181818"/>
+<rect x="0" y="144" width="189" height="18" fill="#181818"/>
+<text x="0" y="158" fill="#a3a3a3" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs">  3  Services</text>
+<text x="207" y="158" fill="#a3a3a3" font-weight="400" textLength="144" lengthAdjust="spacingAndGlyphs">    &quot;failure&quot;: {</text>
+<rect x="1143" y="144" width="99" height="18" fill="#181818"/>
+<text x="1143" y="158" fill="#a3a3a3" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs"> Size</text>
+<rect x="1242" y="144" width="189" height="18" fill="#181818"/>
+<text x="1242" y="158" fill="#f5f5f5" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs">1308 bytes</text>
+<rect x="0" y="162" width="189" height="18" fill="#181818"/>
+<text x="207" y="176" fill="#a3a3a3" font-weight="400" textLength="162" lengthAdjust="spacingAndGlyphs">      &quot;applied&quot;: [</text>
+<rect x="1143" y="162" width="99" height="18" fill="#181818"/>
+<text x="1143" y="176" fill="#a3a3a3" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs"> Log lines</text>
+<rect x="1242" y="162" width="189" height="18" fill="#181818"/>
+<text x="1242" y="176" fill="#f5f5f5" font-weight="400" textLength="9" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="0" y="180" width="189" height="18" fill="#181818"/>
+<text x="0" y="194" fill="#a3a3a3" font-weight="400" textLength="126" lengthAdjust="spacingAndGlyphs">  4  Resources</text>
+<text x="207" y="194" fill="#a3a3a3" font-weight="400" textLength="414" lengthAdjust="spacingAndGlyphs">        &quot;498c03e5-25a1-4d99-ba6e-86e7f5d5d845&quot;</text>
+<rect x="1143" y="180" width="99" height="18" fill="#181818"/>
+<text x="1143" y="194" fill="#a3a3a3" font-weight="400" textLength="81" lengthAdjust="spacingAndGlyphs"> Redacted</text>
+<rect x="1242" y="180" width="9" height="18" fill="#181818"/>
+<text x="1242" y="194" fill="#fbbf24" font-weight="400" textLength="9" lengthAdjust="spacingAndGlyphs">0</text>
+<rect x="1251" y="180" width="180" height="18" fill="#181818"/>
+<rect x="0" y="198" width="189" height="18" fill="#181818"/>
+<text x="207" y="212" fill="#a3a3a3" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs">      ],</text>
+<rect x="1143" y="198" width="54" height="18" fill="#181818"/>
+<text x="1143" y="212" fill="#f5f5f5" font-weight="700" textLength="54" lengthAdjust="spacingAndGlyphs"> Files</text>
+<rect x="1197" y="198" width="234" height="18" fill="#181818"/>
+<rect x="0" y="216" width="189" height="18" fill="#181818"/>
+<text x="0" y="230" fill="#a3a3a3" font-weight="400" textLength="81" lengthAdjust="spacingAndGlyphs">  5  Logs</text>
+<text x="207" y="230" fill="#a3a3a3" font-weight="400" textLength="171" lengthAdjust="spacingAndGlyphs">      &quot;attempt&quot;: 2,</text>
+<rect x="1143" y="216" width="117" height="18" fill="#181818"/>
+<text x="1143" y="230" fill="#a3a3a3" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs"> package.json</text>
+<rect x="1260" y="216" width="171" height="18" fill="#181818"/>
+<rect x="0" y="234" width="189" height="18" fill="#181818"/>
+<text x="207" y="248" fill="#a3a3a3" font-weight="400" textLength="225" lengthAdjust="spacingAndGlyphs">      &quot;code&quot;: &quot;E_DOCKER&quot;,</text>
+<rect x="1143" y="234" width="63" height="18" fill="#181818"/>
+<text x="1143" y="248" fill="#a3a3a3" font-weight="400" textLength="63" lengthAdjust="spacingAndGlyphs"> .nvmrc</text>
+<rect x="1206" y="234" width="225" height="18" fill="#181818"/>
+<rect x="0" y="252" width="189" height="18" fill="#181818"/>
+<text x="0" y="266" fill="#a3a3a3" font-weight="400" textLength="144" lengthAdjust="spacingAndGlyphs">  6  Environment</text>
+<text x="207" y="266" fill="#a3a3a3" font-weight="400" textLength="873" lengthAdjust="spacingAndGlyphs">      &quot;error&quot;: &quot;Docker Engine is unavailable. Start a local Linux engine and run capsule doctor&quot;,</text>
+<rect x="1143" y="252" width="90" height="18" fill="#181818"/>
+<text x="1143" y="266" fill="#a3a3a3" font-weight="400" textLength="90" lengthAdjust="spacingAndGlyphs"> server.js</text>
+<rect x="1233" y="252" width="198" height="18" fill="#181818"/>
+<rect x="0" y="270" width="189" height="18" fill="#181818"/>
+<text x="207" y="284" fill="#a3a3a3" font-weight="400" textLength="216" lengthAdjust="spacingAndGlyphs">      &quot;exit_code&quot;: null,</text>
+<rect x="1143" y="270" width="288" height="18" fill="#181818"/>
+<rect x="0" y="288" width="189" height="18" fill="#212121"/>
+<text x="0" y="302" fill="#a78bfa" font-weight="700" textLength="153" lengthAdjust="spacingAndGlyphs">▎ 7  Intelligence</text>
+<text x="207" y="302" fill="#a3a3a3" font-weight="400" textLength="207" lengthAdjust="spacingAndGlyphs">      &quot;exit_status&quot;: 4,</text>
+<rect x="1143" y="288" width="288" height="18" fill="#181818"/>
+<rect x="0" y="306" width="189" height="18" fill="#181818"/>
+<text x="207" y="320" fill="#a3a3a3" font-weight="400" textLength="729" lengthAdjust="spacingAndGlyphs">      &quot;hint&quot;: &quot;Run capsule doctor and check Docker Desktop or the local socket.&quot;,</text>
+<rect x="1143" y="306" width="288" height="18" fill="#181818"/>
+<rect x="0" y="324" width="189" height="18" fill="#181818"/>
+<text x="0" y="338" fill="#a3a3a3" font-weight="400" textLength="108" lengthAdjust="spacingAndGlyphs">  8  Patches</text>
+<text x="207" y="338" fill="#a3a3a3" font-weight="400" textLength="144" lengthAdjust="spacingAndGlyphs">      &quot;local&quot;: {</text>
+<rect x="1143" y="324" width="288" height="18" fill="#181818"/>
+<rect x="0" y="342" width="189" height="18" fill="#181818"/>
+<text x="207" y="356" fill="#a3a3a3" font-weight="400" textLength="387" lengthAdjust="spacingAndGlyphs">        &quot;category&quot;: &quot;docker_configuration&quot;,</text>
+<rect x="1143" y="342" width="288" height="18" fill="#181818"/>
+<rect x="0" y="360" width="189" height="18" fill="#181818"/>
+<text x="0" y="374" fill="#a3a3a3" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs">  9  Settings</text>
+<text x="207" y="374" fill="#a3a3a3" font-weight="400" textLength="918" lengthAdjust="spacingAndGlyphs">        &quot;evidence&quot;: &quot;Docker Engine is unavailable. Start a local Linux engine and run capsule doctor&quot;,</text>
+<rect x="1143" y="360" width="288" height="18" fill="#181818"/>
+<rect x="0" y="378" width="189" height="18" fill="#181818"/>
+<text x="207" y="392" fill="#a3a3a3" font-weight="400" textLength="702" lengthAdjust="spacingAndGlyphs">        &quot;suggestion&quot;: &quot;Run cap doctor and review the project&#x27;s Docker policy.&quot;</text>
+<rect x="1143" y="378" width="288" height="18" fill="#181818"/>
+<rect x="0" y="396" width="189" height="18" fill="#181818"/>
+<text x="207" y="410" fill="#a3a3a3" font-weight="400" textLength="72" lengthAdjust="spacingAndGlyphs">      },</text>
+<rect x="1143" y="396" width="288" height="18" fill="#181818"/>
+<rect x="0" y="414" width="189" height="18" fill="#181818"/>
+<text x="207" y="428" fill="#a3a3a3" font-weight="400" textLength="207" lengthAdjust="spacingAndGlyphs">      &quot;name&quot;: &quot;broken&quot;,</text>
+<rect x="1143" y="414" width="288" height="18" fill="#181818"/>
+<rect x="0" y="432" width="189" height="18" fill="#181818"/>
+<text x="207" y="446" fill="#a3a3a3" font-weight="400" textLength="522" lengthAdjust="spacingAndGlyphs">      &quot;operation&quot;: &quot;be031c9e-a642-4c48-b5e1-0c6339ce5a0d&quot;,</text>
+<rect x="1143" y="432" width="288" height="18" fill="#181818"/>
+<rect x="0" y="450" width="189" height="18" fill="#181818"/>
+<text x="207" y="464" fill="#a3a3a3" font-weight="400" textLength="324" lengthAdjust="spacingAndGlyphs">      &quot;stage&quot;: &quot;Check requirements&quot;,</text>
+<rect x="1143" y="450" width="288" height="18" fill="#181818"/>
+<rect x="0" y="468" width="189" height="18" fill="#181818"/>
+<text x="207" y="482" fill="#a3a3a3" font-weight="400" textLength="180" lengthAdjust="spacingAndGlyphs">      &quot;state&quot;: null,</text>
+<rect x="1143" y="468" width="288" height="18" fill="#181818"/>
+<rect x="0" y="486" width="189" height="18" fill="#181818"/>
+<text x="207" y="500" fill="#a3a3a3" font-weight="400" textLength="882" lengthAdjust="spacingAndGlyphs">      &quot;stopped&quot;: &quot;Docker Engine is unavailable. Start a local Linux engine and run capsule doctor&quot;</text>
+<rect x="1143" y="486" width="288" height="18" fill="#181818"/>
+<rect x="0" y="504" width="189" height="18" fill="#181818"/>
+<text x="207" y="518" fill="#a3a3a3" font-weight="400" textLength="54" lengthAdjust="spacingAndGlyphs">    },</text>
+<rect x="1143" y="504" width="288" height="18" fill="#181818"/>
+<rect x="0" y="522" width="189" height="18" fill="#181818"/>
+<text x="207" y="536" fill="#a3a3a3" font-weight="400" textLength="270" lengthAdjust="spacingAndGlyphs">    &quot;recent_conversation&quot;: [],</text>
+<rect x="1143" y="522" width="288" height="18" fill="#181818"/>
+<rect x="0" y="540" width="189" height="18" fill="#181818"/>
+<text x="207" y="554" fill="#a3a3a3" font-weight="400" textLength="252" lengthAdjust="spacingAndGlyphs">    &quot;source_available&quot;: true</text>
+<rect x="1143" y="540" width="288" height="18" fill="#181818"/>
+<rect x="0" y="558" width="189" height="18" fill="#181818"/>
+<text x="207" y="572" fill="#a3a3a3" font-weight="400" textLength="36" lengthAdjust="spacingAndGlyphs">  },</text>
+<rect x="1143" y="558" width="288" height="18" fill="#181818"/>
+<rect x="0" y="576" width="189" height="18" fill="#181818"/>
+<text x="207" y="590" fill="#a3a3a3" font-weight="400" textLength="837" lengthAdjust="spacingAndGlyphs">  &quot;question&quot;: &quot;Compare .nvmrc with package.json. What Node version should I choose and why?&quot;,</text>
+<rect x="1143" y="576" width="288" height="18" fill="#181818"/>
+<rect x="0" y="594" width="189" height="18" fill="#181818"/>
+<text x="207" y="608" fill="#a3a3a3" font-weight="400" textLength="198" lengthAdjust="spacingAndGlyphs">  &quot;untrusted_files&quot;: [</text>
+<rect x="1143" y="594" width="288" height="18" fill="#181818"/>
+<rect x="0" y="612" width="189" height="18" fill="#181818"/>
+<text x="207" y="626" fill="#a3a3a3" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs">    {</text>
+<rect x="1143" y="612" width="288" height="18" fill="#181818"/>
+<rect x="0" y="630" width="117" height="18" fill="#181818"/>
+<text x="0" y="644" fill="#a78bfa" font-weight="400" textLength="117" lengthAdjust="spacingAndGlyphs">  ^P Commands</text>
+<rect x="117" y="630" width="72" height="18" fill="#181818"/>
+<text x="207" y="644" fill="#a3a3a3" font-weight="400" textLength="171" lengthAdjust="spacingAndGlyphs">      &quot;bytes&quot;: 110,</text>
+<rect x="1143" y="630" width="288" height="18" fill="#181818"/>
+<rect x="0" y="648" width="81" height="18" fill="#181818"/>
+<text x="0" y="662" fill="#a3a3a3" font-weight="400" textLength="81" lengthAdjust="spacingAndGlyphs">  ?  Help</text>
+<rect x="81" y="648" width="108" height="18" fill="#181818"/>
+<text x="207" y="662" fill="#60a5fa" font-weight="400" textLength="450" lengthAdjust="spacingAndGlyphs">Local model / review filtered data before approval</text>
+<rect x="0" y="666" width="189" height="18" fill="#181818"/>
+<text x="207" y="680" fill="#a3a3a3" font-weight="400" textLength="486" lengthAdjust="spacingAndGlyphs">Y  Send reviewed context   N  Cancel   PgUp/Dn  Scroll</text>
+<text x="0" y="698" fill="#737373" font-weight="400" textLength="522" lengthAdjust="spacingAndGlyphs">  Ctrl+P  Commands     Tab  Navigation     [ ]  Switch app</text>
+<rect x="0" y="702" width="9" height="18" fill="#181818"/>
+<rect x="9" y="702" width="27" height="18" fill="#181818"/>
+<text x="9" y="716" fill="#a78bfa" font-weight="700" textLength="27" lengthAdjust="spacingAndGlyphs">Tab</text>
+<rect x="36" y="702" width="63" height="18" fill="#181818"/>
+<text x="36" y="716" fill="#a3a3a3" font-weight="400" textLength="63" lengthAdjust="spacingAndGlyphs"> Panels</text>
+<rect x="99" y="702" width="18" height="18" fill="#181818"/>
+<rect x="117" y="702" width="9" height="18" fill="#181818"/>
+<text x="117" y="716" fill="#a78bfa" font-weight="700" textLength="9" lengthAdjust="spacingAndGlyphs">?</text>
+<rect x="126" y="702" width="45" height="18" fill="#181818"/>
+<text x="126" y="716" fill="#a3a3a3" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs"> Help</text>
+<rect x="171" y="702" width="18" height="18" fill="#181818"/>
+<rect x="189" y="702" width="9" height="18" fill="#181818"/>
+<text x="189" y="716" fill="#a78bfa" font-weight="700" textLength="9" lengthAdjust="spacingAndGlyphs">Q</text>
+<rect x="198" y="702" width="45" height="18" fill="#181818"/>
+<text x="198" y="716" fill="#a3a3a3" font-weight="400" textLength="45" lengthAdjust="spacingAndGlyphs"> Quit</text>
+<rect x="243" y="702" width="1197" height="18" fill="#181818"/>
+<text x="243" y="716" fill="#f5f5f5" font-weight="400" textLength="1188" lengthAdjust="spacingAndGlyphs">                                                                                                                              broken</text>
+</g></svg>

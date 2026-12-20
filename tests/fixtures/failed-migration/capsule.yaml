@@ -1,0 +1,6 @@
+version: 2
+services:
+  postgres:
+    version: "17"
+migrations:
+  command: python migrate.py

@@ -1,0 +1,23 @@
+[package]
+name = "capsule-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+capsule-context.workspace = true
+futures-util = {version = "0.3", default-features = false, features = ["std"]}
+time = {version = "0.3", features = ["parsing"]}
+capsule-services.workspace = true
+capsule-security.workspace = true
+capsule-detect.workspace = true
+anyhow.workspace = true
+bollard.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+
+
+[lints]
+workspace = true

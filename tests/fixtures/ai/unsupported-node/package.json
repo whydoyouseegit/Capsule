@@ -1,0 +1,5 @@
+{
+  "name": "capsule-runtime",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.js" }
+}

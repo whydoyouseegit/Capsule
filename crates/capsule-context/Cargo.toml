@@ -1,0 +1,19 @@
+[package]
+name = "capsule-context"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aho-corasick = "1"
+anyhow.workspace = true
+capsule-security.workspace = true
+ignore = "0.4"
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tempfile.workspace = true
+
+[lints]
+workspace = true

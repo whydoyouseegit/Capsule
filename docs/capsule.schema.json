@@ -1,0 +1,572 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Capsule 0.4.1 project",
+  "description": "Launch configuration. Use version 2 for managed services, health checks and migrations.",
+  "required": [
+    "version"
+  ],
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,62}$"
+    },
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "language": {
+          "enum": [
+            "node",
+            "node.js",
+            "python",
+            "static",
+            "docker",
+            "rust",
+            "go",
+            "java",
+            "php",
+            "ruby",
+            ".net",
+            "unknown"
+          ]
+        },
+        "version": {
+          "type": "string",
+          "description": "Node.js or Python version. Quote numeric values."
+        },
+        "packageManager": {
+          "enum": [
+            "npm",
+            "pnpm",
+            "yarn",
+            "requirements",
+            "pip",
+            "pipenv",
+            "poetry"
+          ]
+        }
+      }
+    },
+    "build": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "install": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9 _./:=@,+-]+$",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "command": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9 _./:=@,+-]+$",
+          "minLength": 1,
+          "maxLength": 1024
+        }
+      }
+    },
+    "start": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "command": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9 _./:=@,+-]+$",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "port": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535
+        }
+      }
+    },
+    "environment": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-zA-Z_][a-zA-Z0-9_]{0,127}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "required": {
+            "type": "boolean"
+          },
+          "secret": {
+            "type": "boolean"
+          },
+          "generate": {
+            "type": "boolean",
+            "description": "Only supported for local signing or session secrets."
+          },
+          "default": {
+            "type": "string",
+            "description": "Non-secret defaults only."
+          },
+          "from": {
+            "type": "string",
+            "pattern": "^services\\.(postgres|redis|mysql|mariadb|mongodb|valkey)\\.(url|database|password|host|port|user)$"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "anyOf": [
+                {
+                  "required": [
+                    "secret"
+                  ],
+                  "properties": {
+                    "secret": {
+                      "const": true
+                    }
+                  }
+                },
+                {
+                  "required": [
+                    "generate"
+                  ],
+                  "properties": {
+                    "generate": {
+                      "const": true
+                    }
+                  }
+                }
+              ]
+            },
+            "then": {
+              "not": {
+                "required": [
+                  "default"
+                ]
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "from"
+              ]
+            },
+            "then": {
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "default"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "generate"
+                    ],
+                    "properties": {
+                      "generate": {
+                        "const": true
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "resources": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "memory": {
+          "type": "string",
+          "pattern": "^[0-9]+([KkMmGg][iI]?)?[bB]?$"
+        },
+        "cpu": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 8
+        }
+      }
+    },
+    "services": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "postgres": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string",
+              "enum": [
+                "17",
+                "16",
+                "15"
+              ]
+            },
+            "database": {
+              "type": "string",
+              "pattern": "^[a-zA-Z][a-zA-Z_0-9]{0,62}$"
+            },
+            "persistent": {
+              "type": "boolean",
+              "default": true
+            }
+          }
+        },
+        "redis": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string",
+              "enum": [
+                "7",
+                "7.4"
+              ]
+            },
+            "persistent": {
+              "type": "boolean",
+              "default": true
+            }
+          }
+        },
+        "mysql": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string",
+              "enum": [
+                "8.4",
+                "8.0"
+              ]
+            },
+            "database": {
+              "type": "string",
+              "pattern": "^[a-zA-Z][a-zA-Z_0-9]{0,62}$"
+            },
+            "persistent": {
+              "type": "boolean",
+              "default": true
+            }
+          }
+        },
+        "mariadb": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string",
+              "enum": [
+                "11.4",
+                "10.11"
+              ]
+            },
+            "database": {
+              "type": "string",
+              "pattern": "^[a-zA-Z][a-zA-Z_0-9]{0,62}$"
+            },
+            "persistent": {
+              "type": "boolean",
+              "default": true
+            }
+          }
+        },
+        "mongodb": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string",
+              "enum": [
+                "8.0",
+                "7.0"
+              ]
+            },
+            "database": {
+              "type": "string",
+              "pattern": "^[a-zA-Z][a-zA-Z_0-9]{0,62}$"
+            },
+            "persistent": {
+              "type": "boolean",
+              "default": true
+            }
+          }
+        },
+        "valkey": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string",
+              "enum": [
+                "8",
+                "7.2"
+              ]
+            },
+            "persistent": {
+              "type": "boolean",
+              "default": true
+            }
+          }
+        }
+      }
+    },
+    "healthcheck": {
+      "type": "object",
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^/(?!/)[A-Za-z0-9_/.-]*$",
+          "maxLength": 511
+        },
+        "timeout": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 300,
+          "default": 60
+        }
+      }
+    },
+    "migrations": {
+      "type": "object",
+      "required": [
+        "command"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "command": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9 _./:=@,+-]+$",
+          "maxLength": 1024
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "version": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "services": false,
+          "healthcheck": false,
+          "migrations": false,
+          "environment": {
+            "additionalProperties": {
+              "properties": {
+                "from": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "not": {
+          "required": [
+            "services"
+          ],
+          "properties": {
+            "services": {
+              "required": [
+                "postgres"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "environment": {
+            "additionalProperties": {
+              "properties": {
+                "from": {
+                  "not": {
+                    "pattern": "^services\\.postgres\\."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "not": {
+          "required": [
+            "services"
+          ],
+          "properties": {
+            "services": {
+              "required": [
+                "redis"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "environment": {
+            "additionalProperties": {
+              "properties": {
+                "from": {
+                  "not": {
+                    "pattern": "^services\\.redis\\."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "not": {
+          "required": [
+            "services"
+          ],
+          "properties": {
+            "services": {
+              "required": [
+                "mysql"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "environment": {
+            "additionalProperties": {
+              "properties": {
+                "from": {
+                  "not": {
+                    "pattern": "^services\\.mysql\\."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "not": {
+          "required": [
+            "services"
+          ],
+          "properties": {
+            "services": {
+              "required": [
+                "mariadb"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "environment": {
+            "additionalProperties": {
+              "properties": {
+                "from": {
+                  "not": {
+                    "pattern": "^services\\.mariadb\\."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "not": {
+          "required": [
+            "services"
+          ],
+          "properties": {
+            "services": {
+              "required": [
+                "mongodb"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "environment": {
+            "additionalProperties": {
+              "properties": {
+                "from": {
+                  "not": {
+                    "pattern": "^services\\.mongodb\\."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "not": {
+          "required": [
+            "services"
+          ],
+          "properties": {
+            "services": {
+              "required": [
+                "valkey"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "environment": {
+            "additionalProperties": {
+              "properties": {
+                "from": {
+                  "not": {
+                    "pattern": "^services\\.valkey\\."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

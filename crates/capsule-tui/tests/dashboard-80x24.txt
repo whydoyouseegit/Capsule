@@ -1,0 +1,24 @@
+  <>Capsule 0.4.1  /  Dashboard                                         AI off
+--------------------------------------------------------------------------------
+  ! Docker Engine unavailable                                      D  Diagnose
+
+
+  Your workspace is empty
+  Start with a local directory or a GitHub repository.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  Ctrl+P  Commands     Tab  Screens
+ 0 Home  N New project  ? Help  Q Quit

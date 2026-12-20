@@ -1,0 +1,16 @@
+version: 2
+name: nextjs-postgres
+runtime:
+  language: node
+  version: "24"
+services:
+  postgres:
+    version: "17"
+    database: demo
+    persistent: true
+environment:
+  DATABASE_URL:
+    from: services.postgres.url
+healthcheck:
+  path: /
+  timeout: 90

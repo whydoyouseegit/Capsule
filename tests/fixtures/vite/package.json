@@ -1,0 +1,7 @@
+{
+  "name": "capsule-vite",
+  "private": true,
+  "packageManager": "pnpm@10.12.1",
+  "scripts": { "dev": "vite", "build": "vite build" },
+  "devDependencies": { "vite": "6.4.3" }
+}
