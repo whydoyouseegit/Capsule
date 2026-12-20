@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" width="100%" alt="Capsule" />
+  <img src="assets/banner.gif" width="100%" alt="Capsule" />
 </p>
 
 <p align="center">
