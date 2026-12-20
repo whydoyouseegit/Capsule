@@ -8,7 +8,7 @@ use crate::{
 };
 use anyhow::Result;
 use crossterm::{
-    cursor::{Hide, Show},
+    cursor::{Hide, MoveTo, Show},
     event::{
         self, DisableBracketedPaste, DisableMouseCapture, EnableBracketedPaste, EnableMouseCapture,
         Event as Input, KeyEventKind,
@@ -62,6 +62,8 @@ impl Guard {
             io::stdout(),
             EnterAlternateScreen,
             Hide,
+            terminal::Clear(terminal::ClearType::All),
+            MoveTo(0, 0),
             EnableBracketedPaste
         )?;
         if mouse {
@@ -126,8 +128,9 @@ pub fn run(app: &mut App, assisted: Assisted) -> Result<()> {
         active: false,
     };
     guard.enter(app.mouse())?;
+    // The alternate screen starts at a known position. Terminal::clear would
+    // request a cursor report that some Unix PTYs never answer.
     let mut term = Terminal::new(CrosstermBackend::new(io::stdout()))?;
-    term.clear()?;
     let (tx, rx) = mpsc::channel();
     let shared = Shared(CancellationToken::new());
     // Some consoles report an interrupt as an OS signal instead of a key event.
@@ -210,6 +213,7 @@ pub fn run(app: &mut App, assisted: Assisted) -> Result<()> {
                 app.stages.clear()
             }
             if matches!(job, Job::Shell(..) | Job::Assisted(..) | Job::Setup) {
+                drop(term);
                 guard.leave();
                 let result = match job {
                     Job::Setup => match app.options.setup {
@@ -235,7 +239,7 @@ pub fn run(app: &mut App, assisted: Assisted) -> Result<()> {
                 };
                 let _ = interrupt_rx.try_recv();
                 guard.enter(app.mouse())?;
-                term.clear()?;
+                term = Terminal::new(CrosstermBackend::new(io::stdout()))?;
                 app.receive(Event::Done(result));
             } else {
                 jobs::spawn(job, app.options.offline, tx.clone(), cancel)
@@ -309,7 +313,6 @@ pub fn run(app: &mut App, assisted: Assisted) -> Result<()> {
             }
             Input::Resize(..) => {
                 term.autoresize()?;
-                term.clear()?;
                 Ok(())
             }
             _ => continue,

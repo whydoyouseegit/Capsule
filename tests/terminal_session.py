@@ -49,6 +49,8 @@ class Session:
             finally:
                 os.close(slave)
             self.write = lambda data: os.write(self.fd, data.encode())
+            # Answer terminal status queries with the actual emulated cursor.
+            self.screen.write_process_input = self.write
         self.reader = threading.Thread(target=self._read, daemon=True)
         self.reader.start()
 
@@ -75,7 +77,12 @@ class Session:
             if data is None:
                 if exiting:
                     return
-                raise AssertionError(f"Unexpected exit while waiting for {expected}")
+                raise AssertionError(
+                    f"Unexpected exit while waiting for {expected}. "
+                    f"Received {len(self.raw)} characters, "
+                    f"alternate screen entered: {'?1049h' in self.raw}, "
+                    f"cursor queried: {'[6n' in self.raw}"
+                )
             self.raw = (self.raw + data)[-512_000:]
             if not exiting:
                 self.stream.feed(data)

@@ -70,6 +70,18 @@ pub fn root() -> Result<PathBuf> {
         .to_owned())
 }
 
+/// Owns the advisory lock for one mutation of a named instance.
+#[derive(Debug)]
+pub struct InstanceLock(File);
+
+impl Drop for InstanceLock {
+    fn drop(&mut self) {
+        // A concurrent fork may keep a duplicate descriptor until exec. Release
+        // the lock at the end of the operation even while that copy is open.
+        let _ = fs2::FileExt::unlock(&self.0);
+    }
+}
+
 pub struct Store {
     db: Connection,
     root: PathBuf,
@@ -92,7 +104,7 @@ impl Store {
  PRAGMA user_version=2; COMMIT;")?;
         Ok(Self { db, root })
     }
-    pub fn lock(&self, name: &str) -> Result<File> {
+    pub fn lock(&self, name: &str) -> Result<InstanceLock> {
         capsule_security::name(name)?;
         let lock = File::options()
             .create(true)
@@ -104,7 +116,7 @@ impl Store {
             )?;
         fs2::FileExt::try_lock_exclusive(&lock)
             .context("Another operation is in progress for this name. Retry after it completes")?;
-        Ok(lock)
+        Ok(InstanceLock(lock))
     }
     pub fn available(&self, name: &str) -> Result<()> {
         ensure!(
@@ -287,4 +299,23 @@ pub fn saved_values(i: &Instance) -> Result<Values> {
         values.insert(k.clone(), value);
     }
     Ok(values)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn duplicate_descriptor_cannot_extend_an_operation_lock() -> Result<()> {
+        let dir = tempfile::tempdir()?;
+        let db = Store::at(dir.path().into())?;
+        let guard = db.lock("preview")?;
+        let duplicate = guard.0.try_clone()?;
+        assert!(db.lock("Preview").is_err());
+        drop(guard);
+        let _next = db.lock("preview")?;
+        drop(duplicate);
+        assert!(db.lock("preview").is_err());
+        Ok(())
+    }
 }
