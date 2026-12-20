@@ -82,7 +82,9 @@ fn saved(a: &mut App, names: &[&str]) -> Result<()> {
 #[test]
 fn dashboard_snapshot() -> Result<()> {
     let mut a = app()?;
+    // The test switches the mode after startup, so resolve the icon set too.
     a.theme.ascii = true;
+    a.theme.icons = a.prefs.icon_mode().resolved(a.theme.ascii);
     a.sync(Arc::default());
     let text = snap(&mut a, 80, 24)?;
     let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/dashboard-80x24.txt");
