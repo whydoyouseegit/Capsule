@@ -3,7 +3,13 @@ name: Release archives
 on:
   workflow_dispatch:
   push:
+    branches: [main]
+    paths: [".github/release-version"]
     tags: ["v*"]
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -22,10 +28,15 @@ jobs:
         id: check
         shell: python
         run: |
-          import json, os, subprocess, tomllib
+          import json, os, re, subprocess, tomllib
           from pathlib import Path
 
           version = tomllib.loads(Path("Cargo.toml").read_text(encoding="utf-8"))["workspace"]["package"]["version"]
+          if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
+              raise SystemExit("Only stable semantic versions can be published.")
+          if os.environ["GITHUB_EVENT_NAME"] == "push" and os.environ["GITHUB_REF_TYPE"] == "branch":
+              if Path(".github/release-version").read_text().strip() != "v" + version:
+                  raise SystemExit("Release request must match the workspace version.")
           data = json.loads(subprocess.check_output(["cargo", "metadata", "--locked", "--format-version", "1", "--no-deps"]))
           packages = {p["name"]: p["version"] for p in data["packages"]}
           if packages.get("capsule-cli") != version or set(packages.values()) != {version}:
@@ -74,7 +85,7 @@ jobs:
           PLATFORM: ${{ matrix.platform }}
           ARCH: ${{ matrix.arch }}
         run: |
-          import os, subprocess, tarfile, zipfile
+          import os, subprocess, tarfile, zipfile, hashlib
           from pathlib import Path
 
           version, platform, arch = (os.environ[key] for key in ("VERSION", "PLATFORM", "ARCH"))
@@ -90,7 +101,7 @@ jobs:
                   raise SystemExit(f"Expected {command} {version}, got {actual}.")
               files.append(binary)
           Path("artifacts").mkdir()
-          name = f"artifacts/capsule-v{version}-{platform}-{arch}"
+          name = f"artifacts/capsule-{platform}-{arch}"
           if platform == "windows":
               with zipfile.ZipFile(name + ".zip", "x", compression=zipfile.ZIP_DEFLATED) as archive:
                   for path in files:
@@ -99,10 +110,35 @@ jobs:
               with tarfile.open(name + ".tar.gz", "x:gz") as archive:
                   for path in files:
                       archive.add(path, arcname=path.name, recursive=False)
+          package, = Path("artifacts").glob("capsule-*")
+          digest = hashlib.sha256(package.read_bytes()).hexdigest()
+          Path("artifacts/SHA256SUMS").write_bytes(f"{digest}  {package.name}\n".encode("ascii"))
+      - name: Smoke test the Windows installer and both packaged binaries
+        if: runner.os == 'Windows'
+        shell: powershell
+        env:
+          CAPSULE_INSTALL_DIR: ${{ runner.temp }}\test-bin
+          CAPSULE_VERSION: v${{ needs.version.outputs.version }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & ./scripts/install.ps1 -FromDir ./artifacts
+          if ($LASTEXITCODE -ne 0) { throw 'Installation failed' }
+          & "$env:CAPSULE_INSTALL_DIR\cap.exe" inspect ./examples/hello --offline --json
+          if ($LASTEXITCODE -ne 0) { throw 'Example inspection failed' }
+      - name: Smoke test the Unix installer and inspect a local project
+        if: runner.os != 'Windows'
+        shell: bash
+        env:
+          CAPSULE_INSTALL_DIR: ${{ runner.temp }}/test-bin
+          CAPSULE_VERSION: v${{ needs.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          sh scripts/install.sh --from-dir ./artifacts
+          "$CAPSULE_INSTALL_DIR/cap" inspect ./examples/hello --offline --json
       - uses: actions/upload-artifact@v7
         with:
           name: native-${{ matrix.platform }}-${{ matrix.arch }}
-          path: artifacts/*
+          path: artifacts/capsule-*
           if-no-files-found: error
           compression-level: 0
 
@@ -111,6 +147,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/download-artifact@v8
         with:
           pattern: native-*
@@ -123,13 +162,16 @@ jobs:
           VERSION: ${{ needs.version.outputs.version }}
         run: |
           set -euo pipefail
-          prefix="capsule-v${VERSION}"
+          prefix="capsule"
           zip="$prefix-windows-x86_64.zip"
           diff -u <(printf '%s\n' LICENSE README.md cap.exe capsule.exe | sort) <(unzip -Z1 "$zip" | sort)
           for target in linux-aarch64 linux-x86_64 macos-aarch64 macos-x86_64; do
             diff -u <(printf '%s\n' LICENSE README.md cap capsule | sort) <(tar -tzf "$prefix-$target.tar.gz" | sort)
           done
-          sha256sum "$prefix"-*.tar.gz "$zip" > SHA256SUMS
+          unzip -p "$zip" cap.exe > cap.exe
+          test -s cap.exe
+          cp ../scripts/install.ps1 ../scripts/install.sh .
+          sha256sum "$prefix"-*.tar.gz "$zip" cap.exe install.ps1 install.sh > SHA256SUMS
           sha256sum --check SHA256SUMS
       - uses: actions/upload-artifact@v7
         with:
@@ -137,3 +179,65 @@ jobs:
           path: artifacts/*
           if-no-files-found: error
           compression-level: 0
+
+  publish:
+    needs: [version, checksums]
+    if: github.event_name == 'push'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: capsule-v${{ needs.version.outputs.version }}
+          path: artifacts
+      - name: Publish the verified build for this exact revision
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: v${{ needs.version.outputs.version }}
+        run: |
+          set -euo pipefail
+          (cd artifacts && sha256sum --check SHA256SUMS)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "::error::Release $TAG already exists. Refusing to replace it."
+            exit 1
+          fi
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            args=(--verify-tag)
+          else
+            refs=$(gh api "repos/$GH_REPO/git/matching-refs/tags/$TAG" --jq '.[].ref')
+            if grep -Fqx "refs/tags/$TAG" <<< "$refs"; then
+              echo "::error::Tag $TAG is already taken."
+              exit 1
+            fi
+            args=(--target "$GITHUB_SHA")
+          fi
+          cat > notes.md <<'NOTES'
+          ## Get Capsule
+
+          **Windows x64** · Download `cap.exe` below. Open PowerShell in its folder and run `.\cap.exe` to open the terminal. The ZIP includes both command names.
+
+          **Install both commands** · The installers check the platform archive against SHA256SUMS. Review the scripts before running them.
+
+          Windows PowerShell
+          ```powershell
+          iex (New-Object Net.WebClient).DownloadString('https://github.com/whydoyouseegit/Capsule/releases/latest/download/install.ps1')
+          ```
+
+          macOS or Linux
+          ```sh
+          curl -fsSL https://github.com/whydoyouseegit/Capsule/releases/latest/download/install.sh | sh
+          ```
+
+          These commands install the latest stable version. For this exact build, choose the archive below for your CPU. Apple silicon and Linux ARM64 use aarch64. Intel Macs and Linux x64 use x86_64.
+
+          ## First run
+
+          Try `cap --version` and `cap`. In a project folder, run `cap inspect .` to review the plan. Start a local Linux Docker engine and run `cap run .` to launch it. AI is optional.
+
+          [Installation and first run](https://capsule.daxynpao.com/#docs/install) · [Changelog](https://github.com/whydoyouseegit/Capsule/blob/main/CHANGELOG.md)
+          NOTES
+          gh release create "$TAG" "${args[@]}" --title "Capsule $TAG" --notes-file notes.md artifacts/*

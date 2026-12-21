@@ -1,13 +1,13 @@
 # Changelog
 
-## 0.4.1 — Interactive Experience (unreleased)
+## 0.4.1 — Interactive Experience
 
 - Added a Home session with a multiline command prompt, slash completion, project mentions and searchable session history. Bare `cap` and `capsule` open the interface on eligible terminals. `--classic` prints the compact guide.
 - Kept the Command Center screens and moved navigation out of the default dashboard layout. `cap ui --screen dashboard` opens the summary directly.
 - Added inline project inspection, launch review, real stage updates, cancellation, output copying and retries for eligible operations.
 - Added optional questions and comparisons in Home. A review precedes each request. `/fix` can propose a patch for one application. Applying it requires a separate decision.
 - Added the Capsule Native palette, optional pixel mascot and five icon modes. Existing palettes and custom theme files remain supported.
-- Added issue and pull request templates, a community code of conduct and version-checked archive and checksum jobs. The workflow produces build artifacts only.
+- Added issue and pull request templates, a community code of conduct and version-checked archive and checksum jobs. Published native builds for five platforms, a standalone Windows executable and user installers with SHA-256 checks.
 
 ## 0.4.0 — Command Center (unreleased)
 

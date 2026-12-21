@@ -26,17 +26,58 @@ Capsule turns a local folder or a public GitHub repository into a Docker environ
 
 **0.4.1 · Interactive Experience** brings project commands, launch progress and optional AI chat into one terminal session. You can inspect a local project without Docker, an account or an internet connection.
 
-## Quick Start
+## Installation
 
-From the repository root, try the [included site](examples/hello). [Install Capsule](#installation) first if `cap` is new to your shell.
+**[Download cap.exe for Windows x64](https://github.com/whydoyouseegit/Capsule/releases/latest/download/cap.exe)** · [All platforms](https://github.com/whydoyouseegit/Capsule/releases/latest) · [SHA256SUMS](https://github.com/whydoyouseegit/Capsule/releases/latest/download/SHA256SUMS)
+
+Open PowerShell in the download folder and type `.\cap.exe` to open Capsule. To install both `cap` and `capsule` for your user account, choose the command for your shell. The installers verify the archive checksum before extracting the binaries. You can [review both scripts](scripts) first.
+
+**Windows PowerShell** · Installs to `%LOCALAPPDATA%\Capsule\bin` and adds it to your user PATH.
+
+```powershell
+iex (New-Object Net.WebClient).DownloadString('https://github.com/whydoyouseegit/Capsule/releases/latest/download/install.ps1')
+```
+
+**Linux and macOS** · Installs to `~/.local/bin`. If needed, run `export PATH="$HOME/.local/bin:$PATH"` in your shell.
 
 ```sh
+curl -fsSL https://github.com/whydoyouseegit/Capsule/releases/latest/download/install.sh | sh
+```
+
+Run the same installer to update. To install in a separate directory, set `CAPSULE_INSTALL_DIR` to its absolute path. Both commands use the same local registry and settings.
+
+| Platform | x64 | ARM64 |
+| --- | --- | --- |
+| Windows | [ZIP](https://github.com/whydoyouseegit/Capsule/releases/latest/download/capsule-windows-x86_64.zip) | — |
+| macOS | [Intel](https://github.com/whydoyouseegit/Capsule/releases/latest/download/capsule-macos-x86_64.tar.gz) | [Apple silicon](https://github.com/whydoyouseegit/Capsule/releases/latest/download/capsule-macos-aarch64.tar.gz) |
+| Linux | [x86_64](https://github.com/whydoyouseegit/Capsule/releases/latest/download/capsule-linux-x86_64.tar.gz) | [aarch64](https://github.com/whydoyouseegit/Capsule/releases/latest/download/capsule-linux-aarch64.tar.gz) |
+
+## Quick Start
+
+Run `cap --version` to verify installation, then `cap` to open the interactive terminal. Type `/exit` to get back to your shell. In a project folder, review the detected settings and start the app.
+
+```sh
+cap inspect .
+cap run . --dry-run
+cap run .
+```
+
+The first two commands work without Docker. Starting an app requires a running local Linux Docker engine. Use `cap doctor` to check your setup. [Try a small example from scratch](https://capsule.daxynpao.com/#docs/start).
+
+<details>
+<summary>Build from source and try the bundled example</summary>
+
+Build both binaries with stable Rust, Cargo and a native C toolchain for SQLite.
+
+```sh
+git clone https://github.com/whydoyouseegit/Capsule.git
+cd Capsule
+cargo install --locked --path crates/capsule-cli
 cap inspect ./examples/hello
-cap run ./examples/hello --dry-run
 cap run ./examples/hello --port 8080 -d
 ```
 
-The first two commands only inspect a snapshot. The third needs a local Linux Docker engine. Review the plan before approving it, then open [localhost:8080](http://127.0.0.1:8080/) after the readiness check. For a project already on disk, use `cap run .` from its directory.
+Open [localhost:8080](http://127.0.0.1:8080/) after the readiness check, then check the logs, stop and remove the instance.
 
 ```sh
 cap status hello
@@ -45,42 +86,7 @@ cap stop hello
 cap remove hello
 ```
 
-<details>
-<summary><strong>Try a public GitHub repository</strong> · Next.js and PostgreSQL</summary>
-
-Suppose you want to run [WebGuard](https://github.com/whydoyouseegit/WEBGUARD), a Next.js app backed by PostgreSQL. Start by checking what it needs.
-
-```sh
-cap inspect whydoyouseegit/WEBGUARD
-cap run whydoyouseegit/WEBGUARD --dry-run --auto-services
-```
-
-In the [inspection of revision `148b17f`](docs/validation.md#public-repository-check), Capsule detected Node.js 24, npm, PostgreSQL and three required secrets. Two are database connection strings. The third is a session secret.
-
-With a Linux Docker Engine running, request a local database and configure missing values interactively.
-
-```sh
-cap run whydoyouseegit/WEBGUARD --db postgres --add-env --ui
-```
-
-Review the plan and the migration target before approving them. Use disposable local credentials.
-
 </details>
-
-## Installation
-
-Build both binaries with stable Rust, Cargo and a native C toolchain for SQLite.
-
-```sh
-git clone https://github.com/whydoyouseegit/Capsule.git
-cd Capsule
-cargo install --locked --path crates/capsule-cli
-cap --version
-capsule --version
-cap doctor
-```
-
-`cap` and `capsule` share the same settings, data directory and SQLite registry. A local Docker engine is required to launch applications. GitHub clones, image pulls and package installation may need network access.
 
 <details>
 <summary>System requirements and platform setup</summary>
@@ -94,7 +100,7 @@ cap doctor
 | Launch | Local Linux Docker Engine 28+ with the Docker CLI, BuildKit and Buildx, access to the selected images |
 | Save runtime values | Windows Credential Manager, macOS Keychain or Linux Secret Service |
 
-On Windows, install the Visual Studio C++ build tools and use Docker Desktop in Linux container mode. On macOS, install the Command Line Tools. Linux builds with vendored D-Bus may need a C compiler, make and pkg-config. Docker Compose is an optional diagnostic check. Capsule reads a narrow Compose subset directly.
+For source builds on Windows, install the Visual Studio C++ build tools. Use Linux containers in Docker Desktop. For source builds on macOS, install the Command Line Tools. Linux builds with vendored D-Bus may need a C compiler, make and pkg-config. Docker Compose is an optional diagnostic check. Capsule reads a narrow Compose subset directly.
 
 </details>
 
