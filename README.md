@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Capsule" />
+  <img src="assets/capsule-intro.gif" width="100%" alt="Capsule — From repository to running app in one command. cap run ." />
 </p>
 
 <p align="center">
