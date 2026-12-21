@@ -11,7 +11,7 @@ crossterm = "0.29"
 tokio-util = "0.7"
 unicode-width = "0.2"
 unicode-segmentation = "1"
-sysinfo = "0.37"
+sysinfo = "0.40"
 arboard = { version = "3", default-features = false }
 anyhow.workspace = true
 capsule-ai.workspace = true
