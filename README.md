@@ -13,6 +13,7 @@
 <p align="center">
   <strong>Rust CLI &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Optional AI</strong>
   <br><br>
+  <a href="https://capsule.daxynpao.com/?lang=ru#docs/install">Русская инструкция</a> &nbsp; / &nbsp;
   <a href="#quick-start">Quick Start</a> &nbsp; / &nbsp;
   <a href="#installation">Installation</a> &nbsp; / &nbsp;
   <a href="#interface">Screenshots</a> &nbsp; / &nbsp;
@@ -30,7 +31,7 @@ Capsule turns a local folder or a public GitHub repository into a Docker environ
 
 **[Download cap.exe for Windows x64](https://github.com/whydoyouseegit/Capsule/releases/latest/download/cap.exe)** · [All platforms](https://github.com/whydoyouseegit/Capsule/releases/latest) · [SHA256SUMS](https://github.com/whydoyouseegit/Capsule/releases/latest/download/SHA256SUMS)
 
-Open PowerShell in the download folder and type `.\cap.exe` to open Capsule. To install both `cap` and `capsule` for your user account, choose the command for your shell. The installers verify the archive checksum before extracting the binaries. You can [review both scripts](scripts) first.
+For a manual download, compare the output of `Get-FileHash .\cap.exe -Algorithm SHA256` with the `cap.exe` entry in `SHA256SUMS`. Open PowerShell in the download folder and type `.\cap.exe` to open Capsule. To install both `cap` and `capsule` for your user account, choose the command for your shell. The installers verify the archive checksum before extracting the binaries. You can [review both scripts](scripts) first.
 
 **Windows PowerShell** · Installs to `%LOCALAPPDATA%\Capsule\bin` and adds it to your user PATH.
 

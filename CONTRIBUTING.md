@@ -29,7 +29,14 @@ An optional argument points at a directory containing both executables. The test
 
 - [CI](.github/workflows/ci.yml) runs formatting, Clippy, workspace tests, release builds, private installation and terminal checks on Windows, Linux and macOS.
 - [Docker integration](.github/workflows/docker-tests.yml) runs the ignored Docker suites serially on a Linux runner for branch pushes and manual dispatch. The recovery test uses a loopback test provider.
-- [Release archives](.github/workflows/release.yml) accepts manual dispatch or a tag matching the workspace version, such as `v0.4.1` for version `0.4.1`. The workflow packages both executable names with the license and README, verifies the archive contents and produces `SHA256SUMS`. It uploads workflow artifacts only. Review the actual job results and verify checksums before distributing any archive.
+- [Release archives](.github/workflows/release.yml) builds for Windows x64, Linux x64 and ARM64, and both Intel and Apple silicon Macs. A manual run builds and checks the artifacts without publishing anything.
+
+### Publishing a stable version
+
+1. Bump the workspace and lockfile versions together and update the changelog. Check CI and Docker integration on the intended revision.
+2. Choose one trigger. Push a matching tag such as `v0.4.2`, or update [the release request](.github/release-version) on `main` to that exact tag in a separate commit. The latter creates the tag at the commit that requested publication.
+3. Review the [release run](https://github.com/whydoyouseegit/Capsule/actions/workflows/release.yml). Each runner checks both executables, tests the installer against a local archive and inspects a sample project. The publishing job runs only after the platform checks and SHA-256 verification pass. Existing releases are never overwritten.
+4. Check [the latest release](https://github.com/whydoyouseegit/Capsule/releases/latest) and [the download page](https://capsule.daxynpao.com/#docs/install). Keep the filenames stable. The website and installers use `releases/latest/download/`, and updates depend on the filenames in `SHA256SUMS`.
 
 ## Intelligence development
 
