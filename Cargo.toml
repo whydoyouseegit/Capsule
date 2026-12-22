@@ -14,7 +14,7 @@ capsule-context = { path = "crates/capsule-context" }
 capsule-patches = { path = "crates/capsule-patches" }
 capsule-services = { path = "crates/capsule-services" }
 clap_complete = "4.5"
-sha2 = "0.10"
+sha2 = "0.11"
 capsule-security = { path = "crates/capsule-security" }
 capsule-detect = { path = "crates/capsule-detect" }
 capsule-runtime = { path = "crates/capsule-runtime" }
